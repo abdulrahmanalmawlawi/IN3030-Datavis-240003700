@@ -1,0 +1,449 @@
+year,date,stage,knockout,homeTeam,awayTeam,homeRank,awayRank,score,penalties,penaltyScore,winner,loser,winnerRank,loserRank,rankGap,outcome
+1998,1998-06-10,group stage,0,Brazil,Scotland,1,36,2-1,0,,Brazil,Scotland,1,36,-35,favourite won
+1998,1998-06-10,group stage,0,Morocco,Norway,15,11,2-2,0,,,,,,,draw
+1998,1998-06-11,group stage,0,Italy,Chile,7,15,2-2,0,,,,,,,draw
+1998,1998-06-11,group stage,0,Cameroon,Austria,37,21,1-1,0,,,,,,,draw
+1998,1998-06-12,group stage,0,Paraguay,Bulgaria,26,34,0-0,0,,,,,,,draw
+1998,1998-06-12,group stage,0,Saudi Arabia,Denmark,32,17,0-1,0,,Denmark,Saudi Arabia,17,32,-15,favourite won
+1998,1998-06-12,group stage,0,France,South Africa,2,27,3-0,0,,France,South Africa,2,27,-25,favourite won
+1998,1998-06-13,group stage,0,Spain,Nigeria,13,64,2-3,0,,Nigeria,Spain,64,13,51,upset
+1998,1998-06-13,group stage,0,South Korea,Mexico,21,11,1-3,0,,Mexico,South Korea,11,21,-10,favourite won
+1998,1998-06-13,group stage,0,Netherlands,Belgium,7,31,0-0,0,,,,,,,draw
+1998,1998-06-14,group stage,0,Argentina,Japan,5,21,1-0,0,,Argentina,Japan,5,21,-16,favourite won
+1998,1998-06-14,group stage,0,Yugoslavia,Iran,7,37,1-0,0,,Yugoslavia,Iran,7,37,-30,favourite won
+1998,1998-06-14,group stage,0,Jamaica,Croatia,27,4,1-3,0,,Croatia,Jamaica,4,27,-23,favourite won
+1998,1998-06-15,group stage,0,England,Tunisia,10,21,2-0,0,,England,Tunisia,10,21,-11,favourite won
+1998,1998-06-15,group stage,0,Romania,Colombia,13,17,1-0,0,,Romania,Colombia,13,17,-4,favourite won
+1998,1998-06-15,group stage,0,Germany,United States,3,19,2-0,0,,Germany,United States,3,19,-16,favourite won
+1998,1998-06-16,group stage,0,Scotland,Norway,36,11,1-1,0,,,,,,,draw
+1998,1998-06-16,group stage,0,Brazil,Morocco,1,15,3-0,0,,Brazil,Morocco,1,15,-14,favourite won
+1998,1998-06-17,group stage,0,Chile,Austria,15,21,1-1,0,,,,,,,draw
+1998,1998-06-17,group stage,0,Italy,Cameroon,7,37,3-0,0,,Italy,Cameroon,7,37,-30,favourite won
+1998,1998-06-18,group stage,0,South Africa,Denmark,27,17,1-1,0,,,,,,,draw
+1998,1998-06-18,group stage,0,France,Saudi Arabia,2,32,4-0,0,,France,Saudi Arabia,2,32,-30,favourite won
+1998,1998-06-19,group stage,0,Nigeria,Bulgaria,64,34,1-0,0,,Nigeria,Bulgaria,64,34,30,upset
+1998,1998-06-19,group stage,0,Spain,Paraguay,13,26,0-0,0,,,,,,,draw
+1998,1998-06-20,group stage,0,Japan,Croatia,21,4,0-1,0,,Croatia,Japan,4,21,-17,favourite won
+1998,1998-06-20,group stage,0,Belgium,Mexico,31,11,2-2,0,,,,,,,draw
+1998,1998-06-20,group stage,0,Netherlands,South Korea,7,21,5-0,0,,Netherlands,South Korea,7,21,-14,favourite won
+1998,1998-06-21,group stage,0,Germany,Yugoslavia,3,7,2-2,0,,,,,,,draw
+1998,1998-06-21,group stage,0,Argentina,Jamaica,5,27,5-0,0,,Argentina,Jamaica,5,27,-22,favourite won
+1998,1998-06-21,group stage,0,United States,Iran,19,37,1-2,0,,Iran,United States,37,19,18,upset
+1998,1998-06-22,group stage,0,Colombia,Tunisia,17,21,1-0,0,,Colombia,Tunisia,17,21,-4,favourite won
+1998,1998-06-22,group stage,0,Romania,England,13,10,2-1,0,,Romania,England,13,10,3,upset
+1998,1998-06-23,group stage,0,Chile,Cameroon,15,37,1-1,0,,,,,,,draw
+1998,1998-06-23,group stage,0,Italy,Austria,7,21,2-1,0,,Italy,Austria,7,21,-14,favourite won
+1998,1998-06-23,group stage,0,Brazil,Norway,1,11,1-2,0,,Norway,Brazil,11,1,10,upset
+1998,1998-06-23,group stage,0,Scotland,Morocco,36,15,0-3,0,,Morocco,Scotland,15,36,-21,favourite won
+1998,1998-06-24,group stage,0,France,Denmark,2,17,2-1,0,,France,Denmark,2,17,-15,favourite won
+1998,1998-06-24,group stage,0,South Africa,Saudi Arabia,27,32,2-2,0,,,,,,,draw
+1998,1998-06-24,group stage,0,Nigeria,Paraguay,64,26,1-3,0,,Paraguay,Nigeria,26,64,-38,favourite won
+1998,1998-06-24,group stage,0,Spain,Bulgaria,13,34,6-1,0,,Spain,Bulgaria,13,34,-21,favourite won
+1998,1998-06-25,group stage,0,Belgium,South Korea,31,21,1-1,0,,,,,,,draw
+1998,1998-06-25,group stage,0,Netherlands,Mexico,7,11,2-2,0,,,,,,,draw
+1998,1998-06-25,group stage,0,Germany,Iran,3,37,2-0,0,,Germany,Iran,3,37,-34,favourite won
+1998,1998-06-25,group stage,0,United States,Yugoslavia,19,7,0-1,0,,Yugoslavia,United States,7,19,-12,favourite won
+1998,1998-06-26,group stage,0,Argentina,Croatia,5,4,1-0,0,,Argentina,Croatia,5,4,1,upset
+1998,1998-06-26,group stage,0,Japan,Jamaica,21,27,1-2,0,,Jamaica,Japan,27,21,6,upset
+1998,1998-06-26,group stage,0,Colombia,England,17,10,0-2,0,,England,Colombia,10,17,-7,favourite won
+1998,1998-06-26,group stage,0,Romania,Tunisia,13,21,1-1,0,,,,,,,draw
+1998,1998-06-27,round of 16,1,Italy,Norway,7,11,1-0,0,,Italy,Norway,7,11,-4,favourite won
+1998,1998-06-27,round of 16,1,Brazil,Chile,1,15,4-1,0,,Brazil,Chile,1,15,-14,favourite won
+1998,1998-06-28,round of 16,1,France,Paraguay,2,26,1-0,0,,France,Paraguay,2,26,-24,favourite won
+1998,1998-06-28,round of 16,1,Nigeria,Denmark,64,17,1-4,0,,Denmark,Nigeria,17,64,-47,favourite won
+1998,1998-06-29,round of 16,1,Germany,Mexico,3,11,2-1,0,,Germany,Mexico,3,11,-8,favourite won
+1998,1998-06-29,round of 16,1,Netherlands,Yugoslavia,7,7,2-1,0,,Netherlands,Yugoslavia,7,7,0,favourite won
+1998,1998-06-30,round of 16,1,Romania,Croatia,13,4,0-1,0,,Croatia,Romania,4,13,-9,favourite won
+1998,1998-06-30,round of 16,1,Argentina,England,5,10,2-2,1,4-3,Argentina,England,5,10,-5,favourite won
+1998,1998-07-03,quarter-finals,1,Italy,France,7,2,0-0,1,3-4,France,Italy,2,7,-5,favourite won
+1998,1998-07-03,quarter-finals,1,Brazil,Denmark,1,17,3-2,0,,Brazil,Denmark,1,17,-16,favourite won
+1998,1998-07-04,quarter-finals,1,Netherlands,Argentina,7,5,2-1,0,,Netherlands,Argentina,7,5,2,upset
+1998,1998-07-04,quarter-finals,1,Germany,Croatia,3,4,0-3,0,,Croatia,Germany,4,3,1,upset
+1998,1998-07-07,semi-finals,1,Brazil,Netherlands,1,7,1-1,1,4-2,Brazil,Netherlands,1,7,-6,favourite won
+1998,1998-07-08,semi-finals,1,France,Croatia,2,4,2-1,0,,France,Croatia,2,4,-2,favourite won
+1998,1998-07-11,third-place match,1,Netherlands,Croatia,7,4,1-2,0,,Croatia,Netherlands,4,7,-3,favourite won
+1998,1998-07-12,final,1,Brazil,France,1,2,0-3,0,,France,Brazil,2,1,1,upset
+2002,2002-05-31,group stage,0,France,Senegal,2,31,0-1,0,,Senegal,France,31,2,29,upset
+2002,2002-06-01,group stage,0,Republic of Ireland,Cameroon,14,17,1-1,0,,,,,,,draw
+2002,2002-06-01,group stage,0,Uruguay,Denmark,23,13,1-2,0,,Denmark,Uruguay,13,23,-10,favourite won
+2002,2002-06-01,group stage,0,Germany,Saudi Arabia,5,38,8-0,0,,Germany,Saudi Arabia,5,38,-33,favourite won
+2002,2002-06-02,group stage,0,Argentina,Nigeria,2,29,1-0,0,,Argentina,Nigeria,2,29,-27,favourite won
+2002,2002-06-02,group stage,0,Paraguay,South Africa,18,33,2-2,0,,,,,,,draw
+2002,2002-06-02,group stage,0,England,Sweden,8,20,1-1,0,,,,,,,draw
+2002,2002-06-02,group stage,0,Spain,Slovenia,4,35,3-1,0,,Spain,Slovenia,4,35,-31,favourite won
+2002,2002-06-03,group stage,0,Croatia,Mexico,27,6,0-1,0,,Mexico,Croatia,6,27,-21,favourite won
+2002,2002-06-03,group stage,0,Brazil,Turkey,1,12,2-1,0,,Brazil,Turkey,1,12,-11,favourite won
+2002,2002-06-03,group stage,0,Italy,Ecuador,10,31,2-0,0,,Italy,Ecuador,10,31,-21,favourite won
+2002,2002-06-04,group stage,0,China,Costa Rica,51,26,0-2,0,,Costa Rica,China,26,51,-25,favourite won
+2002,2002-06-04,group stage,0,Japan,Belgium,24,19,2-2,0,,,,,,,draw
+2002,2002-06-04,group stage,0,South Korea,Poland,22,39,2-0,0,,South Korea,Poland,22,39,-17,favourite won
+2002,2002-06-05,group stage,0,Russia,Tunisia,28,36,2-0,0,,Russia,Tunisia,28,36,-8,favourite won
+2002,2002-06-05,group stage,0,United States,Portugal,11,7,3-2,0,,United States,Portugal,11,7,4,upset
+2002,2002-06-05,group stage,0,Germany,Republic of Ireland,5,14,1-1,0,,,,,,,draw
+2002,2002-06-06,group stage,0,Denmark,Senegal,13,31,1-1,0,,,,,,,draw
+2002,2002-06-06,group stage,0,Cameroon,Saudi Arabia,17,38,1-0,0,,Cameroon,Saudi Arabia,17,38,-21,favourite won
+2002,2002-06-06,group stage,0,France,Uruguay,2,23,0-0,0,,,,,,,draw
+2002,2002-06-07,group stage,0,Sweden,Nigeria,20,29,2-1,0,,Sweden,Nigeria,20,29,-9,favourite won
+2002,2002-06-07,group stage,0,Spain,Paraguay,4,18,3-1,0,,Spain,Paraguay,4,18,-14,favourite won
+2002,2002-06-07,group stage,0,Argentina,England,2,8,0-1,0,,England,Argentina,8,2,6,upset
+2002,2002-06-08,group stage,0,South Africa,Slovenia,33,35,1-0,0,,South Africa,Slovenia,33,35,-2,favourite won
+2002,2002-06-08,group stage,0,Italy,Croatia,10,27,1-2,0,,Croatia,Italy,27,10,17,upset
+2002,2002-06-08,group stage,0,Brazil,China,1,51,4-0,0,,Brazil,China,1,51,-50,favourite won
+2002,2002-06-09,group stage,0,Mexico,Ecuador,6,31,2-1,0,,Mexico,Ecuador,6,31,-25,favourite won
+2002,2002-06-09,group stage,0,Costa Rica,Turkey,26,12,1-1,0,,,,,,,draw
+2002,2002-06-09,group stage,0,Japan,Russia,24,28,1-0,0,,Japan,Russia,24,28,-4,favourite won
+2002,2002-06-10,group stage,0,South Korea,United States,22,11,1-1,0,,,,,,,draw
+2002,2002-06-10,group stage,0,Tunisia,Belgium,36,19,1-1,0,,,,,,,draw
+2002,2002-06-10,group stage,0,Portugal,Poland,7,39,4-0,0,,Portugal,Poland,7,39,-32,favourite won
+2002,2002-06-11,group stage,0,Denmark,France,13,2,2-0,0,,Denmark,France,13,2,11,upset
+2002,2002-06-11,group stage,0,Senegal,Uruguay,31,23,3-3,0,,,,,,,draw
+2002,2002-06-11,group stage,0,Cameroon,Germany,17,5,0-2,0,,Germany,Cameroon,5,17,-12,favourite won
+2002,2002-06-11,group stage,0,Saudi Arabia,Republic of Ireland,38,14,0-3,0,,Republic of Ireland,Saudi Arabia,14,38,-24,favourite won
+2002,2002-06-12,group stage,0,Nigeria,England,29,8,0-0,0,,,,,,,draw
+2002,2002-06-12,group stage,0,Sweden,Argentina,20,2,1-1,0,,,,,,,draw
+2002,2002-06-12,group stage,0,Slovenia,Paraguay,35,18,1-3,0,,Paraguay,Slovenia,18,35,-17,favourite won
+2002,2002-06-12,group stage,0,South Africa,Spain,33,4,2-3,0,,Spain,South Africa,4,33,-29,favourite won
+2002,2002-06-13,group stage,0,Costa Rica,Brazil,26,1,2-5,0,,Brazil,Costa Rica,1,26,-25,favourite won
+2002,2002-06-13,group stage,0,Turkey,China,12,51,3-0,0,,Turkey,China,12,51,-39,favourite won
+2002,2002-06-13,group stage,0,Ecuador,Croatia,31,27,1-0,0,,Ecuador,Croatia,31,27,4,upset
+2002,2002-06-13,group stage,0,Mexico,Italy,6,10,1-1,0,,,,,,,draw
+2002,2002-06-14,group stage,0,Belgium,Russia,19,28,3-2,0,,Belgium,Russia,19,28,-9,favourite won
+2002,2002-06-14,group stage,0,Tunisia,Japan,36,24,0-2,0,,Japan,Tunisia,24,36,-12,favourite won
+2002,2002-06-14,group stage,0,Poland,United States,39,11,3-1,0,,Poland,United States,39,11,28,upset
+2002,2002-06-14,group stage,0,Portugal,South Korea,7,22,0-1,0,,South Korea,Portugal,22,7,15,upset
+2002,2002-06-15,round of 16,1,Germany,Paraguay,5,18,1-0,0,,Germany,Paraguay,5,18,-13,favourite won
+2002,2002-06-15,round of 16,1,Denmark,England,13,8,0-3,0,,England,Denmark,8,13,-5,favourite won
+2002,2002-06-16,round of 16,1,Sweden,Senegal,20,31,1-2,0,,Senegal,Sweden,31,20,11,upset
+2002,2002-06-16,round of 16,1,Spain,Republic of Ireland,4,14,1-1,1,3-2,Spain,Republic of Ireland,4,14,-10,favourite won
+2002,2002-06-17,round of 16,1,Mexico,United States,6,11,0-2,0,,United States,Mexico,11,6,5,upset
+2002,2002-06-17,round of 16,1,Brazil,Belgium,1,19,2-0,0,,Brazil,Belgium,1,19,-18,favourite won
+2002,2002-06-18,round of 16,1,Japan,Turkey,24,12,0-1,0,,Turkey,Japan,12,24,-12,favourite won
+2002,2002-06-18,round of 16,1,South Korea,Italy,22,10,2-1,0,,South Korea,Italy,22,10,12,upset
+2002,2002-06-21,quarter-finals,1,England,Brazil,8,1,1-2,0,,Brazil,England,1,8,-7,favourite won
+2002,2002-06-21,quarter-finals,1,Germany,United States,5,11,1-0,0,,Germany,United States,5,11,-6,favourite won
+2002,2002-06-22,quarter-finals,1,Spain,South Korea,4,22,0-0,1,3-5,South Korea,Spain,22,4,18,upset
+2002,2002-06-22,quarter-finals,1,Senegal,Turkey,31,12,0-1,0,,Turkey,Senegal,12,31,-19,favourite won
+2002,2002-06-25,semi-finals,1,Germany,South Korea,5,22,1-0,0,,Germany,South Korea,5,22,-17,favourite won
+2002,2002-06-26,semi-finals,1,Brazil,Turkey,1,12,1-0,0,,Brazil,Turkey,1,12,-11,favourite won
+2002,2002-06-29,third-place match,1,South Korea,Turkey,22,12,2-3,0,,Turkey,South Korea,12,22,-10,favourite won
+2002,2002-06-30,final,1,Germany,Brazil,5,1,0-2,0,,Brazil,Germany,1,5,-4,favourite won
+2006,2006-06-09,group stage,0,Germany,Costa Rica,9,46,4-2,0,,Germany,Costa Rica,9,46,-37,favourite won
+2006,2006-06-09,group stage,0,Poland,Ecuador,30,28,0-2,0,,Ecuador,Poland,28,30,-2,favourite won
+2006,2006-06-10,group stage,0,England,Paraguay,5,19,1-0,0,,England,Paraguay,5,19,-14,favourite won
+2006,2006-06-10,group stage,0,Trinidad and Tobago,Sweden,65,22,0-0,0,,,,,,,draw
+2006,2006-06-10,group stage,0,Argentina,Ivory Coast,3,20,2-1,0,,Argentina,Ivory Coast,3,20,-17,favourite won
+2006,2006-06-11,group stage,0,Serbia and Montenegro,Netherlands,36,6,0-1,0,,Netherlands,Serbia and Montenegro,6,36,-30,favourite won
+2006,2006-06-11,group stage,0,Mexico,Iran,18,48,3-1,0,,Mexico,Iran,18,48,-30,favourite won
+2006,2006-06-11,group stage,0,Angola,Portugal,56,8,0-1,0,,Portugal,Angola,8,56,-48,favourite won
+2006,2006-06-12,group stage,0,Australia,Japan,33,50,3-1,0,,Australia,Japan,33,50,-17,favourite won
+2006,2006-06-12,group stage,0,United States,Czech Republic,16,10,0-3,0,,Czech Republic,United States,10,16,-6,favourite won
+2006,2006-06-12,group stage,0,Italy,Ghana,2,25,2-0,0,,Italy,Ghana,2,25,-23,favourite won
+2006,2006-06-13,group stage,0,South Korea,Togo,57,49,2-1,0,,South Korea,Togo,57,49,8,upset
+2006,2006-06-13,group stage,0,France,Switzerland,4,13,0-0,0,,,,,,,draw
+2006,2006-06-13,group stage,0,Brazil,Croatia,1,23,1-0,0,,Brazil,Croatia,1,23,-22,favourite won
+2006,2006-06-14,group stage,0,Spain,Ukraine,7,15,4-0,0,,Spain,Ukraine,7,15,-8,favourite won
+2006,2006-06-14,group stage,0,Tunisia,Saudi Arabia,31,82,2-2,0,,,,,,,draw
+2006,2006-06-14,group stage,0,Germany,Poland,9,30,1-0,0,,Germany,Poland,9,30,-21,favourite won
+2006,2006-06-15,group stage,0,Ecuador,Costa Rica,28,46,3-0,0,,Ecuador,Costa Rica,28,46,-18,favourite won
+2006,2006-06-15,group stage,0,England,Trinidad and Tobago,5,65,2-0,0,,England,Trinidad and Tobago,5,65,-60,favourite won
+2006,2006-06-15,group stage,0,Sweden,Paraguay,22,19,1-0,0,,Sweden,Paraguay,22,19,3,upset
+2006,2006-06-16,group stage,0,Argentina,Serbia and Montenegro,3,36,6-0,0,,Argentina,Serbia and Montenegro,3,36,-33,favourite won
+2006,2006-06-16,group stage,0,Netherlands,Ivory Coast,6,20,2-1,0,,Netherlands,Ivory Coast,6,20,-14,favourite won
+2006,2006-06-16,group stage,0,Mexico,Angola,18,56,0-0,0,,,,,,,draw
+2006,2006-06-17,group stage,0,Portugal,Iran,8,48,2-0,0,,Portugal,Iran,8,48,-40,favourite won
+2006,2006-06-17,group stage,0,Czech Republic,Ghana,10,25,0-2,0,,Ghana,Czech Republic,25,10,15,upset
+2006,2006-06-17,group stage,0,Italy,United States,2,16,1-1,0,,,,,,,draw
+2006,2006-06-18,group stage,0,Japan,Croatia,50,23,0-0,0,,,,,,,draw
+2006,2006-06-18,group stage,0,Brazil,Australia,1,33,2-0,0,,Brazil,Australia,1,33,-32,favourite won
+2006,2006-06-18,group stage,0,France,South Korea,4,57,1-1,0,,,,,,,draw
+2006,2006-06-19,group stage,0,Togo,Switzerland,49,13,0-2,0,,Switzerland,Togo,13,49,-36,favourite won
+2006,2006-06-19,group stage,0,Saudi Arabia,Ukraine,82,15,0-4,0,,Ukraine,Saudi Arabia,15,82,-67,favourite won
+2006,2006-06-19,group stage,0,Spain,Tunisia,7,31,3-1,0,,Spain,Tunisia,7,31,-24,favourite won
+2006,2006-06-20,group stage,0,Costa Rica,Poland,46,30,1-2,0,,Poland,Costa Rica,30,46,-16,favourite won
+2006,2006-06-20,group stage,0,Ecuador,Germany,28,9,0-3,0,,Germany,Ecuador,9,28,-19,favourite won
+2006,2006-06-20,group stage,0,Paraguay,Trinidad and Tobago,19,65,2-0,0,,Paraguay,Trinidad and Tobago,19,65,-46,favourite won
+2006,2006-06-20,group stage,0,Sweden,England,22,5,2-2,0,,,,,,,draw
+2006,2006-06-21,group stage,0,Iran,Angola,48,56,1-1,0,,,,,,,draw
+2006,2006-06-21,group stage,0,Portugal,Mexico,8,18,2-1,0,,Portugal,Mexico,8,18,-10,favourite won
+2006,2006-06-21,group stage,0,Ivory Coast,Serbia and Montenegro,20,36,3-2,0,,Ivory Coast,Serbia and Montenegro,20,36,-16,favourite won
+2006,2006-06-21,group stage,0,Netherlands,Argentina,6,3,0-0,0,,,,,,,draw
+2006,2006-06-22,group stage,0,Czech Republic,Italy,10,2,0-2,0,,Italy,Czech Republic,2,10,-8,favourite won
+2006,2006-06-22,group stage,0,Ghana,United States,25,16,2-1,0,,Ghana,United States,25,16,9,upset
+2006,2006-06-22,group stage,0,Croatia,Australia,23,33,2-2,0,,,,,,,draw
+2006,2006-06-22,group stage,0,Japan,Brazil,50,1,1-4,0,,Brazil,Japan,1,50,-49,favourite won
+2006,2006-06-23,group stage,0,Saudi Arabia,Spain,82,7,0-1,0,,Spain,Saudi Arabia,7,82,-75,favourite won
+2006,2006-06-23,group stage,0,Ukraine,Tunisia,15,31,1-0,0,,Ukraine,Tunisia,15,31,-16,favourite won
+2006,2006-06-23,group stage,0,Switzerland,South Korea,13,57,2-0,0,,Switzerland,South Korea,13,57,-44,favourite won
+2006,2006-06-23,group stage,0,Togo,France,49,4,0-2,0,,France,Togo,4,49,-45,favourite won
+2006,2006-06-24,round of 16,1,Germany,Sweden,9,22,2-0,0,,Germany,Sweden,9,22,-13,favourite won
+2006,2006-06-24,round of 16,1,Argentina,Mexico,3,18,2-1,0,,Argentina,Mexico,3,18,-15,favourite won
+2006,2006-06-25,round of 16,1,England,Ecuador,5,28,1-0,0,,England,Ecuador,5,28,-23,favourite won
+2006,2006-06-25,round of 16,1,Portugal,Netherlands,8,6,1-0,0,,Portugal,Netherlands,8,6,2,upset
+2006,2006-06-26,round of 16,1,Italy,Australia,2,33,1-0,0,,Italy,Australia,2,33,-31,favourite won
+2006,2006-06-26,round of 16,1,Switzerland,Ukraine,13,15,0-0,1,0-3,Ukraine,Switzerland,15,13,2,upset
+2006,2006-06-27,round of 16,1,Brazil,Ghana,1,25,3-0,0,,Brazil,Ghana,1,25,-24,favourite won
+2006,2006-06-27,round of 16,1,Spain,France,7,4,1-3,0,,France,Spain,4,7,-3,favourite won
+2006,2006-06-30,quarter-finals,1,Germany,Argentina,9,3,1-1,1,4-2,Germany,Argentina,9,3,6,upset
+2006,2006-06-30,quarter-finals,1,Italy,Ukraine,2,15,3-0,0,,Italy,Ukraine,2,15,-13,favourite won
+2006,2006-07-01,quarter-finals,1,England,Portugal,5,8,0-0,1,1-3,Portugal,England,8,5,3,upset
+2006,2006-07-01,quarter-finals,1,Brazil,France,1,4,0-1,0,,France,Brazil,4,1,3,upset
+2006,2006-07-04,semi-finals,1,Germany,Italy,9,2,0-2,0,,Italy,Germany,2,9,-7,favourite won
+2006,2006-07-05,semi-finals,1,Portugal,France,8,4,0-1,0,,France,Portugal,4,8,-4,favourite won
+2006,2006-07-08,third-place match,1,Germany,Portugal,9,8,3-1,0,,Germany,Portugal,9,8,1,upset
+2006,2006-07-09,final,1,Italy,France,2,4,1-1,1,5-3,Italy,France,2,4,-2,favourite won
+2010,2010-06-11,group stage,0,South Africa,Mexico,66,24,1-1,0,,,,,,,draw
+2010,2010-06-11,group stage,0,Uruguay,France,6,21,0-0,0,,,,,,,draw
+2010,2010-06-12,group stage,0,South Korea,Greece,44,12,2-0,0,,South Korea,Greece,44,12,32,upset
+2010,2010-06-12,group stage,0,Argentina,Nigeria,5,30,1-0,0,,Argentina,Nigeria,5,30,-25,favourite won
+2010,2010-06-12,group stage,0,England,United States,7,13,1-1,0,,,,,,,draw
+2010,2010-06-13,group stage,0,Algeria,Slovenia,33,19,0-1,0,,Slovenia,Algeria,19,33,-14,favourite won
+2010,2010-06-13,group stage,0,Serbia,Ghana,13,23,0-1,0,,Ghana,Serbia,23,13,10,upset
+2010,2010-06-13,group stage,0,Germany,Australia,4,20,4-0,0,,Germany,Australia,4,20,-16,favourite won
+2010,2010-06-14,group stage,0,Netherlands,Denmark,2,29,2-0,0,,Netherlands,Denmark,2,29,-27,favourite won
+2010,2010-06-14,group stage,0,Japan,Cameroon,32,40,1-0,0,,Japan,Cameroon,32,40,-8,favourite won
+2010,2010-06-14,group stage,0,Italy,Paraguay,11,16,1-1,0,,,,,,,draw
+2010,2010-06-15,group stage,0,New Zealand,Slovakia,54,27,1-1,0,,,,,,,draw
+2010,2010-06-15,group stage,0,Ivory Coast,Portugal,26,8,0-0,0,,,,,,,draw
+2010,2010-06-15,group stage,0,Brazil,North Korea,3,103,2-1,0,,Brazil,North Korea,3,103,-100,favourite won
+2010,2010-06-16,group stage,0,Honduras,Chile,46,10,0-1,0,,Chile,Honduras,10,46,-36,favourite won
+2010,2010-06-16,group stage,0,Spain,Switzerland,1,18,0-1,0,,Switzerland,Spain,18,1,17,upset
+2010,2010-06-16,group stage,0,South Africa,Uruguay,66,6,0-3,0,,Uruguay,South Africa,6,66,-60,favourite won
+2010,2010-06-17,group stage,0,Argentina,South Korea,5,44,4-1,0,,Argentina,South Korea,5,44,-39,favourite won
+2010,2010-06-17,group stage,0,Greece,Nigeria,12,30,2-1,0,,Greece,Nigeria,12,30,-18,favourite won
+2010,2010-06-17,group stage,0,France,Mexico,21,24,0-2,0,,Mexico,France,24,21,3,upset
+2010,2010-06-18,group stage,0,Germany,Serbia,4,13,0-1,0,,Serbia,Germany,13,4,9,upset
+2010,2010-06-18,group stage,0,Slovenia,United States,19,13,2-2,0,,,,,,,draw
+2010,2010-06-18,group stage,0,England,Algeria,7,33,0-0,0,,,,,,,draw
+2010,2010-06-19,group stage,0,Netherlands,Japan,2,32,1-0,0,,Netherlands,Japan,2,32,-30,favourite won
+2010,2010-06-19,group stage,0,Ghana,Australia,23,20,1-1,0,,,,,,,draw
+2010,2010-06-19,group stage,0,Cameroon,Denmark,40,29,1-2,0,,Denmark,Cameroon,29,40,-11,favourite won
+2010,2010-06-20,group stage,0,Slovakia,Paraguay,27,16,0-2,0,,Paraguay,Slovakia,16,27,-11,favourite won
+2010,2010-06-20,group stage,0,Italy,New Zealand,11,54,1-1,0,,,,,,,draw
+2010,2010-06-20,group stage,0,Brazil,Ivory Coast,3,26,3-1,0,,Brazil,Ivory Coast,3,26,-23,favourite won
+2010,2010-06-21,group stage,0,Portugal,North Korea,8,103,7-0,0,,Portugal,North Korea,8,103,-95,favourite won
+2010,2010-06-21,group stage,0,Chile,Switzerland,10,18,1-0,0,,Chile,Switzerland,10,18,-8,favourite won
+2010,2010-06-21,group stage,0,Spain,Honduras,1,46,2-0,0,,Spain,Honduras,1,46,-45,favourite won
+2010,2010-06-22,group stage,0,France,South Africa,21,66,1-2,0,,South Africa,France,66,21,45,upset
+2010,2010-06-22,group stage,0,Mexico,Uruguay,24,6,0-1,0,,Uruguay,Mexico,6,24,-18,favourite won
+2010,2010-06-22,group stage,0,Greece,Argentina,12,5,0-2,0,,Argentina,Greece,5,12,-7,favourite won
+2010,2010-06-22,group stage,0,Nigeria,South Korea,30,44,2-2,0,,,,,,,draw
+2010,2010-06-23,group stage,0,Slovenia,England,19,7,0-1,0,,England,Slovenia,7,19,-12,favourite won
+2010,2010-06-23,group stage,0,United States,Algeria,13,33,1-0,0,,United States,Algeria,13,33,-20,favourite won
+2010,2010-06-23,group stage,0,Australia,Serbia,20,13,2-1,0,,Australia,Serbia,20,13,7,upset
+2010,2010-06-23,group stage,0,Ghana,Germany,23,4,0-1,0,,Germany,Ghana,4,23,-19,favourite won
+2010,2010-06-24,group stage,0,Paraguay,New Zealand,16,54,0-0,0,,,,,,,draw
+2010,2010-06-24,group stage,0,Slovakia,Italy,27,11,3-2,0,,Slovakia,Italy,27,11,16,upset
+2010,2010-06-24,group stage,0,Cameroon,Netherlands,40,2,1-2,0,,Netherlands,Cameroon,2,40,-38,favourite won
+2010,2010-06-24,group stage,0,Denmark,Japan,29,32,1-3,0,,Japan,Denmark,32,29,3,upset
+2010,2010-06-25,group stage,0,North Korea,Ivory Coast,103,26,0-3,0,,Ivory Coast,North Korea,26,103,-77,favourite won
+2010,2010-06-25,group stage,0,Portugal,Brazil,8,3,0-0,0,,,,,,,draw
+2010,2010-06-25,group stage,0,Chile,Spain,10,1,1-2,0,,Spain,Chile,1,10,-9,favourite won
+2010,2010-06-25,group stage,0,Switzerland,Honduras,18,46,0-0,0,,,,,,,draw
+2010,2010-06-26,round of 16,1,Uruguay,South Korea,6,44,2-1,0,,Uruguay,South Korea,6,44,-38,favourite won
+2010,2010-06-26,round of 16,1,United States,Ghana,13,23,1-2,0,,Ghana,United States,23,13,10,upset
+2010,2010-06-27,round of 16,1,Germany,England,4,7,4-1,0,,Germany,England,4,7,-3,favourite won
+2010,2010-06-27,round of 16,1,Argentina,Mexico,5,24,3-1,0,,Argentina,Mexico,5,24,-19,favourite won
+2010,2010-06-28,round of 16,1,Netherlands,Slovakia,2,27,2-1,0,,Netherlands,Slovakia,2,27,-25,favourite won
+2010,2010-06-28,round of 16,1,Brazil,Chile,3,10,3-0,0,,Brazil,Chile,3,10,-7,favourite won
+2010,2010-06-29,round of 16,1,Paraguay,Japan,16,32,0-0,1,5-3,Paraguay,Japan,16,32,-16,favourite won
+2010,2010-06-29,round of 16,1,Spain,Portugal,1,8,1-0,0,,Spain,Portugal,1,8,-7,favourite won
+2010,2010-07-02,quarter-finals,1,Netherlands,Brazil,2,3,2-1,0,,Netherlands,Brazil,2,3,-1,favourite won
+2010,2010-07-02,quarter-finals,1,Uruguay,Ghana,6,23,1-1,1,4-2,Uruguay,Ghana,6,23,-17,favourite won
+2010,2010-07-03,quarter-finals,1,Argentina,Germany,5,4,0-4,0,,Germany,Argentina,4,5,-1,favourite won
+2010,2010-07-03,quarter-finals,1,Paraguay,Spain,16,1,0-1,0,,Spain,Paraguay,1,16,-15,favourite won
+2010,2010-07-06,semi-finals,1,Uruguay,Netherlands,6,2,2-3,0,,Netherlands,Uruguay,2,6,-4,favourite won
+2010,2010-07-07,semi-finals,1,Germany,Spain,4,1,0-1,0,,Spain,Germany,1,4,-3,favourite won
+2010,2010-07-10,third-place match,1,Uruguay,Germany,6,4,2-3,0,,Germany,Uruguay,4,6,-2,favourite won
+2010,2010-07-11,final,1,Netherlands,Spain,2,1,0-1,0,,Spain,Netherlands,1,2,-1,favourite won
+2014,2014-06-12,group stage,0,Brazil,Croatia,7,17,3-1,0,,Brazil,Croatia,7,17,-10,favourite won
+2014,2014-06-13,group stage,0,Mexico,Cameroon,18,53,1-0,0,,Mexico,Cameroon,18,53,-35,favourite won
+2014,2014-06-13,group stage,0,Spain,Netherlands,8,3,1-5,0,,Netherlands,Spain,3,8,-5,favourite won
+2014,2014-06-13,group stage,0,Chile,Australia,12,76,3-1,0,,Chile,Australia,12,76,-64,favourite won
+2014,2014-06-14,group stage,0,Colombia,Greece,4,13,3-0,0,,Colombia,Greece,4,13,-9,favourite won
+2014,2014-06-14,group stage,0,Uruguay,Costa Rica,6,16,1-3,0,,Costa Rica,Uruguay,16,6,10,upset
+2014,2014-06-14,group stage,0,England,Italy,20,14,1-2,0,,Italy,England,14,20,-6,favourite won
+2014,2014-06-14,group stage,0,Ivory Coast,Japan,25,45,2-1,0,,Ivory Coast,Japan,25,45,-20,favourite won
+2014,2014-06-15,group stage,0,Switzerland,Ecuador,9,21,2-1,0,,Switzerland,Ecuador,9,21,-12,favourite won
+2014,2014-06-15,group stage,0,France,Honduras,10,40,3-0,0,,France,Honduras,10,40,-30,favourite won
+2014,2014-06-15,group stage,0,Argentina,Bosnia and Herzegovina,2,19,2-1,0,,Argentina,Bosnia and Herzegovina,2,19,-17,favourite won
+2014,2014-06-16,group stage,0,Germany,Portugal,1,11,4-0,0,,Germany,Portugal,1,11,-10,favourite won
+2014,2014-06-16,group stage,0,Iran,Nigeria,49,34,0-0,0,,,,,,,draw
+2014,2014-06-16,group stage,0,Ghana,United States,38,15,1-2,0,,United States,Ghana,15,38,-23,favourite won
+2014,2014-06-17,group stage,0,Belgium,Algeria,5,24,2-1,0,,Belgium,Algeria,5,24,-19,favourite won
+2014,2014-06-17,group stage,0,Brazil,Mexico,7,18,0-0,0,,,,,,,draw
+2014,2014-06-17,group stage,0,Russia,South Korea,23,56,1-1,0,,,,,,,draw
+2014,2014-06-18,group stage,0,Australia,Netherlands,76,3,2-3,0,,Netherlands,Australia,3,76,-73,favourite won
+2014,2014-06-18,group stage,0,Spain,Chile,8,12,0-2,0,,Chile,Spain,12,8,4,upset
+2014,2014-06-18,group stage,0,Cameroon,Croatia,53,17,0-4,0,,Croatia,Cameroon,17,53,-36,favourite won
+2014,2014-06-19,group stage,0,Colombia,Ivory Coast,4,25,2-1,0,,Colombia,Ivory Coast,4,25,-21,favourite won
+2014,2014-06-19,group stage,0,Uruguay,England,6,20,2-1,0,,Uruguay,England,6,20,-14,favourite won
+2014,2014-06-19,group stage,0,Japan,Greece,45,13,0-0,0,,,,,,,draw
+2014,2014-06-20,group stage,0,Italy,Costa Rica,14,16,0-1,0,,Costa Rica,Italy,16,14,2,upset
+2014,2014-06-20,group stage,0,Switzerland,France,9,10,2-5,0,,France,Switzerland,10,9,1,upset
+2014,2014-06-20,group stage,0,Honduras,Ecuador,40,21,1-2,0,,Ecuador,Honduras,21,40,-19,favourite won
+2014,2014-06-21,group stage,0,Argentina,Iran,2,49,1-0,0,,Argentina,Iran,2,49,-47,favourite won
+2014,2014-06-21,group stage,0,Germany,Ghana,1,38,2-2,0,,,,,,,draw
+2014,2014-06-21,group stage,0,Nigeria,Bosnia and Herzegovina,34,19,1-0,0,,Nigeria,Bosnia and Herzegovina,34,19,15,upset
+2014,2014-06-22,group stage,0,Belgium,Russia,5,23,1-0,0,,Belgium,Russia,5,23,-18,favourite won
+2014,2014-06-22,group stage,0,South Korea,Algeria,56,24,2-4,0,,Algeria,South Korea,24,56,-32,favourite won
+2014,2014-06-22,group stage,0,United States,Portugal,15,11,2-2,0,,,,,,,draw
+2014,2014-06-23,group stage,0,Australia,Spain,76,8,0-3,0,,Spain,Australia,8,76,-68,favourite won
+2014,2014-06-23,group stage,0,Netherlands,Chile,3,12,2-0,0,,Netherlands,Chile,3,12,-9,favourite won
+2014,2014-06-23,group stage,0,Cameroon,Brazil,53,7,1-4,0,,Brazil,Cameroon,7,53,-46,favourite won
+2014,2014-06-23,group stage,0,Croatia,Mexico,17,18,1-3,0,,Mexico,Croatia,18,17,1,upset
+2014,2014-06-24,group stage,0,Costa Rica,England,16,20,0-0,0,,,,,,,draw
+2014,2014-06-24,group stage,0,Italy,Uruguay,14,6,0-1,0,,Uruguay,Italy,6,14,-8,favourite won
+2014,2014-06-24,group stage,0,Japan,Colombia,45,4,1-4,0,,Colombia,Japan,4,45,-41,favourite won
+2014,2014-06-24,group stage,0,Greece,Ivory Coast,13,25,2-1,0,,Greece,Ivory Coast,13,25,-12,favourite won
+2014,2014-06-25,group stage,0,Bosnia and Herzegovina,Iran,19,49,3-1,0,,Bosnia and Herzegovina,Iran,19,49,-30,favourite won
+2014,2014-06-25,group stage,0,Nigeria,Argentina,34,2,2-3,0,,Argentina,Nigeria,2,34,-32,favourite won
+2014,2014-06-25,group stage,0,Honduras,Switzerland,40,9,0-3,0,,Switzerland,Honduras,9,40,-31,favourite won
+2014,2014-06-25,group stage,0,Ecuador,France,21,10,0-0,0,,,,,,,draw
+2014,2014-06-26,group stage,0,Portugal,Ghana,11,38,2-1,0,,Portugal,Ghana,11,38,-27,favourite won
+2014,2014-06-26,group stage,0,United States,Germany,15,1,0-1,0,,Germany,United States,1,15,-14,favourite won
+2014,2014-06-26,group stage,0,Algeria,Russia,24,23,1-1,0,,,,,,,draw
+2014,2014-06-26,group stage,0,South Korea,Belgium,56,5,0-1,0,,Belgium,South Korea,5,56,-51,favourite won
+2014,2014-06-28,round of 16,1,Brazil,Chile,7,12,1-1,1,3-2,Brazil,Chile,7,12,-5,favourite won
+2014,2014-06-28,round of 16,1,Colombia,Uruguay,4,6,2-0,0,,Colombia,Uruguay,4,6,-2,favourite won
+2014,2014-06-29,round of 16,1,Netherlands,Mexico,3,18,2-1,0,,Netherlands,Mexico,3,18,-15,favourite won
+2014,2014-06-29,round of 16,1,Costa Rica,Greece,16,13,1-1,1,5-3,Costa Rica,Greece,16,13,3,upset
+2014,2014-06-30,round of 16,1,France,Nigeria,10,34,2-0,0,,France,Nigeria,10,34,-24,favourite won
+2014,2014-06-30,round of 16,1,Germany,Algeria,1,24,2-1,0,,Germany,Algeria,1,24,-23,favourite won
+2014,2014-07-01,round of 16,1,Argentina,Switzerland,2,9,1-0,0,,Argentina,Switzerland,2,9,-7,favourite won
+2014,2014-07-01,round of 16,1,Belgium,United States,5,15,2-1,0,,Belgium,United States,5,15,-10,favourite won
+2014,2014-07-04,quarter-finals,1,France,Germany,10,1,0-1,0,,Germany,France,1,10,-9,favourite won
+2014,2014-07-04,quarter-finals,1,Brazil,Colombia,7,4,2-1,0,,Brazil,Colombia,7,4,3,upset
+2014,2014-07-05,quarter-finals,1,Argentina,Belgium,2,5,1-0,0,,Argentina,Belgium,2,5,-3,favourite won
+2014,2014-07-05,quarter-finals,1,Netherlands,Costa Rica,3,16,0-0,1,4-3,Netherlands,Costa Rica,3,16,-13,favourite won
+2014,2014-07-08,semi-finals,1,Brazil,Germany,7,1,1-7,0,,Germany,Brazil,1,7,-6,favourite won
+2014,2014-07-09,semi-finals,1,Netherlands,Argentina,3,2,0-0,1,2-4,Argentina,Netherlands,2,3,-1,favourite won
+2014,2014-07-12,third-place match,1,Brazil,Netherlands,7,3,0-3,0,,Netherlands,Brazil,3,7,-4,favourite won
+2014,2014-07-13,final,1,Germany,Argentina,1,2,1-0,0,,Germany,Argentina,1,2,-1,favourite won
+2018,2018-06-14,group stage,0,Russia,Saudi Arabia,49,67,5-0,0,,Russia,Saudi Arabia,49,67,-18,favourite won
+2018,2018-06-15,group stage,0,Egypt,Uruguay,53,14,0-1,0,,Uruguay,Egypt,14,53,-39,favourite won
+2018,2018-06-15,group stage,0,Morocco,Iran,43,28,0-1,0,,Iran,Morocco,28,43,-15,favourite won
+2018,2018-06-15,group stage,0,Portugal,Spain,3,6,3-3,0,,,,,,,draw
+2018,2018-06-16,group stage,0,France,Australia,2,32,2-1,0,,France,Australia,2,32,-30,favourite won
+2018,2018-06-16,group stage,0,Argentina,Iceland,9,22,1-1,0,,,,,,,draw
+2018,2018-06-16,group stage,0,Peru,Denmark,19,15,0-1,0,,Denmark,Peru,15,19,-4,favourite won
+2018,2018-06-16,group stage,0,Croatia,Nigeria,12,47,2-0,0,,Croatia,Nigeria,12,47,-35,favourite won
+2018,2018-06-17,group stage,0,Costa Rica,Serbia,37,30,0-1,0,,Serbia,Costa Rica,30,37,-7,favourite won
+2018,2018-06-17,group stage,0,Germany,Mexico,1,10,0-1,0,,Mexico,Germany,10,1,9,upset
+2018,2018-06-17,group stage,0,Brazil,Switzerland,4,8,1-1,0,,,,,,,draw
+2018,2018-06-18,group stage,0,Sweden,South Korea,21,51,1-0,0,,Sweden,South Korea,21,51,-30,favourite won
+2018,2018-06-18,group stage,0,Belgium,Panama,5,58,3-0,0,,Belgium,Panama,5,58,-53,favourite won
+2018,2018-06-18,group stage,0,Tunisia,England,38,7,1-2,0,,England,Tunisia,7,38,-31,favourite won
+2018,2018-06-19,group stage,0,Colombia,Japan,17,41,1-2,0,,Japan,Colombia,41,17,24,upset
+2018,2018-06-19,group stage,0,Poland,Senegal,13,22,1-2,0,,Senegal,Poland,22,13,9,upset
+2018,2018-06-19,group stage,0,Russia,Egypt,49,53,3-1,0,,Russia,Egypt,49,53,-4,favourite won
+2018,2018-06-20,group stage,0,Portugal,Morocco,3,43,1-0,0,,Portugal,Morocco,3,43,-40,favourite won
+2018,2018-06-20,group stage,0,Uruguay,Saudi Arabia,14,67,1-0,0,,Uruguay,Saudi Arabia,14,67,-53,favourite won
+2018,2018-06-20,group stage,0,Iran,Spain,28,6,0-1,0,,Spain,Iran,6,28,-22,favourite won
+2018,2018-06-21,group stage,0,Denmark,Australia,15,32,1-1,0,,,,,,,draw
+2018,2018-06-21,group stage,0,France,Peru,2,19,1-0,0,,France,Peru,2,19,-17,favourite won
+2018,2018-06-21,group stage,0,Argentina,Croatia,9,12,0-3,0,,Croatia,Argentina,12,9,3,upset
+2018,2018-06-22,group stage,0,Brazil,Costa Rica,4,37,2-0,0,,Brazil,Costa Rica,4,37,-33,favourite won
+2018,2018-06-22,group stage,0,Nigeria,Iceland,47,22,2-0,0,,Nigeria,Iceland,47,22,25,upset
+2018,2018-06-22,group stage,0,Serbia,Switzerland,30,8,1-2,0,,Switzerland,Serbia,8,30,-22,favourite won
+2018,2018-06-23,group stage,0,Belgium,Tunisia,5,38,5-2,0,,Belgium,Tunisia,5,38,-33,favourite won
+2018,2018-06-23,group stage,0,South Korea,Mexico,51,10,1-2,0,,Mexico,South Korea,10,51,-41,favourite won
+2018,2018-06-23,group stage,0,Germany,Sweden,1,21,2-1,0,,Germany,Sweden,1,21,-20,favourite won
+2018,2018-06-24,group stage,0,England,Panama,7,58,6-1,0,,England,Panama,7,58,-51,favourite won
+2018,2018-06-24,group stage,0,Japan,Senegal,41,22,2-2,0,,,,,,,draw
+2018,2018-06-24,group stage,0,Poland,Colombia,13,17,0-3,0,,Colombia,Poland,17,13,4,upset
+2018,2018-06-25,group stage,0,Saudi Arabia,Egypt,67,53,2-1,0,,Saudi Arabia,Egypt,67,53,14,upset
+2018,2018-06-25,group stage,0,Uruguay,Russia,14,49,3-0,0,,Uruguay,Russia,14,49,-35,favourite won
+2018,2018-06-25,group stage,0,Spain,Morocco,6,43,2-2,0,,,,,,,draw
+2018,2018-06-25,group stage,0,Iran,Portugal,28,3,1-1,0,,,,,,,draw
+2018,2018-06-26,group stage,0,Australia,Peru,32,19,0-2,0,,Peru,Australia,19,32,-13,favourite won
+2018,2018-06-26,group stage,0,Denmark,France,15,2,0-0,0,,,,,,,draw
+2018,2018-06-26,group stage,0,Iceland,Croatia,22,12,1-2,0,,Croatia,Iceland,12,22,-10,favourite won
+2018,2018-06-26,group stage,0,Nigeria,Argentina,47,9,1-2,0,,Argentina,Nigeria,9,47,-38,favourite won
+2018,2018-06-27,group stage,0,South Korea,Germany,51,1,2-0,0,,South Korea,Germany,51,1,50,upset
+2018,2018-06-27,group stage,0,Mexico,Sweden,10,21,0-3,0,,Sweden,Mexico,21,10,11,upset
+2018,2018-06-27,group stage,0,Serbia,Brazil,30,4,0-2,0,,Brazil,Serbia,4,30,-26,favourite won
+2018,2018-06-27,group stage,0,Switzerland,Costa Rica,8,37,2-2,0,,,,,,,draw
+2018,2018-06-28,group stage,0,Japan,Poland,41,13,0-1,0,,Poland,Japan,13,41,-28,favourite won
+2018,2018-06-28,group stage,0,Senegal,Colombia,22,17,0-1,0,,Colombia,Senegal,17,22,-5,favourite won
+2018,2018-06-28,group stage,0,England,Belgium,7,5,0-1,0,,Belgium,England,5,7,-2,favourite won
+2018,2018-06-28,group stage,0,Panama,Tunisia,58,38,1-2,0,,Tunisia,Panama,38,58,-20,favourite won
+2018,2018-06-30,round of 16,1,France,Argentina,2,9,4-3,0,,France,Argentina,2,9,-7,favourite won
+2018,2018-06-30,round of 16,1,Uruguay,Portugal,14,3,2-1,0,,Uruguay,Portugal,14,3,11,upset
+2018,2018-07-01,round of 16,1,Spain,Russia,6,49,1-1,1,3-4,Russia,Spain,49,6,43,upset
+2018,2018-07-01,round of 16,1,Croatia,Denmark,12,15,1-1,1,3-2,Croatia,Denmark,12,15,-3,favourite won
+2018,2018-07-02,round of 16,1,Brazil,Mexico,4,10,2-0,0,,Brazil,Mexico,4,10,-6,favourite won
+2018,2018-07-02,round of 16,1,Belgium,Japan,5,41,3-2,0,,Belgium,Japan,5,41,-36,favourite won
+2018,2018-07-03,round of 16,1,Sweden,Switzerland,21,8,1-0,0,,Sweden,Switzerland,21,8,13,upset
+2018,2018-07-03,round of 16,1,Colombia,England,17,7,1-1,1,3-4,England,Colombia,7,17,-10,favourite won
+2018,2018-07-06,quarter-finals,1,Uruguay,France,14,2,0-2,0,,France,Uruguay,2,14,-12,favourite won
+2018,2018-07-06,quarter-finals,1,Brazil,Belgium,4,5,1-2,0,,Belgium,Brazil,5,4,1,upset
+2018,2018-07-07,quarter-finals,1,Sweden,England,21,7,0-2,0,,England,Sweden,7,21,-14,favourite won
+2018,2018-07-07,quarter-finals,1,Russia,Croatia,49,12,2-2,1,3-4,Croatia,Russia,12,49,-37,favourite won
+2018,2018-07-10,semi-finals,1,France,Belgium,2,5,1-0,0,,France,Belgium,2,5,-3,favourite won
+2018,2018-07-11,semi-finals,1,Croatia,England,12,7,2-1,0,,Croatia,England,12,7,5,upset
+2018,2018-07-14,third-place match,1,Belgium,England,5,7,2-0,0,,Belgium,England,5,7,-2,favourite won
+2018,2018-07-15,final,1,France,Croatia,2,12,4-2,0,,France,Croatia,2,12,-10,favourite won
+2022,2022-11-20,group stage,0,Qatar,Ecuador,49,44,0-2,0,,Ecuador,Qatar,44,49,-5,favourite won
+2022,2022-11-21,group stage,0,England,Iran,5,23,6-2,0,,England,Iran,5,23,-18,favourite won
+2022,2022-11-21,group stage,0,Senegal,Netherlands,18,8,0-2,0,,Netherlands,Senegal,8,18,-10,favourite won
+2022,2022-11-21,group stage,0,United States,Wales,14,19,1-1,0,,,,,,,draw
+2022,2022-11-22,group stage,0,Argentina,Saudi Arabia,3,53,1-2,0,,Saudi Arabia,Argentina,53,3,50,upset
+2022,2022-11-22,group stage,0,Denmark,Tunisia,10,30,0-0,0,,,,,,,draw
+2022,2022-11-22,group stage,0,Mexico,Poland,12,26,0-0,0,,,,,,,draw
+2022,2022-11-22,group stage,0,France,Australia,4,39,4-1,0,,France,Australia,4,39,-35,favourite won
+2022,2022-11-23,group stage,0,Morocco,Croatia,22,15,0-0,0,,,,,,,draw
+2022,2022-11-23,group stage,0,Germany,Japan,11,24,1-2,0,,Japan,Germany,24,11,13,upset
+2022,2022-11-23,group stage,0,Spain,Costa Rica,6,34,7-0,0,,Spain,Costa Rica,6,34,-28,favourite won
+2022,2022-11-23,group stage,0,Belgium,Canada,2,43,1-0,0,,Belgium,Canada,2,43,-41,favourite won
+2022,2022-11-24,group stage,0,Switzerland,Cameroon,16,38,1-0,0,,Switzerland,Cameroon,16,38,-22,favourite won
+2022,2022-11-24,group stage,0,Uruguay,South Korea,13,28,0-0,0,,,,,,,draw
+2022,2022-11-24,group stage,0,Portugal,Ghana,9,60,3-2,0,,Portugal,Ghana,9,60,-51,favourite won
+2022,2022-11-24,group stage,0,Brazil,Serbia,1,25,2-0,0,,Brazil,Serbia,1,25,-24,favourite won
+2022,2022-11-25,group stage,0,Wales,Iran,19,23,0-2,0,,Iran,Wales,23,19,4,upset
+2022,2022-11-25,group stage,0,Qatar,Senegal,49,18,1-3,0,,Senegal,Qatar,18,49,-31,favourite won
+2022,2022-11-25,group stage,0,Netherlands,Ecuador,8,44,1-1,0,,,,,,,draw
+2022,2022-11-25,group stage,0,England,United States,5,14,0-0,0,,,,,,,draw
+2022,2022-11-26,group stage,0,Tunisia,Australia,30,39,0-1,0,,Australia,Tunisia,39,30,9,upset
+2022,2022-11-26,group stage,0,Poland,Saudi Arabia,26,53,2-0,0,,Poland,Saudi Arabia,26,53,-27,favourite won
+2022,2022-11-26,group stage,0,France,Denmark,4,10,2-1,0,,France,Denmark,4,10,-6,favourite won
+2022,2022-11-26,group stage,0,Argentina,Mexico,3,12,2-0,0,,Argentina,Mexico,3,12,-9,favourite won
+2022,2022-11-27,group stage,0,Japan,Costa Rica,24,34,0-1,0,,Costa Rica,Japan,34,24,10,upset
+2022,2022-11-27,group stage,0,Belgium,Morocco,2,22,0-2,0,,Morocco,Belgium,22,2,20,upset
+2022,2022-11-27,group stage,0,Croatia,Canada,15,43,4-1,0,,Croatia,Canada,15,43,-28,favourite won
+2022,2022-11-27,group stage,0,Spain,Germany,6,11,1-1,0,,,,,,,draw
+2022,2022-11-28,group stage,0,Cameroon,Serbia,38,25,3-3,0,,,,,,,draw
+2022,2022-11-28,group stage,0,South Korea,Ghana,28,60,2-3,0,,Ghana,South Korea,60,28,32,upset
+2022,2022-11-28,group stage,0,Brazil,Switzerland,1,16,1-0,0,,Brazil,Switzerland,1,16,-15,favourite won
+2022,2022-11-28,group stage,0,Portugal,Uruguay,9,13,2-0,0,,Portugal,Uruguay,9,13,-4,favourite won
+2022,2022-11-29,group stage,0,Ecuador,Senegal,44,18,1-2,0,,Senegal,Ecuador,18,44,-26,favourite won
+2022,2022-11-29,group stage,0,Netherlands,Qatar,8,49,2-0,0,,Netherlands,Qatar,8,49,-41,favourite won
+2022,2022-11-29,group stage,0,Iran,United States,23,14,0-1,0,,United States,Iran,14,23,-9,favourite won
+2022,2022-11-29,group stage,0,Wales,England,19,5,0-3,0,,England,Wales,5,19,-14,favourite won
+2022,2022-11-30,group stage,0,Australia,Denmark,39,10,1-0,0,,Australia,Denmark,39,10,29,upset
+2022,2022-11-30,group stage,0,Tunisia,France,30,4,1-0,0,,Tunisia,France,30,4,26,upset
+2022,2022-11-30,group stage,0,Poland,Argentina,26,3,0-2,0,,Argentina,Poland,3,26,-23,favourite won
+2022,2022-11-30,group stage,0,Saudi Arabia,Mexico,53,12,1-2,0,,Mexico,Saudi Arabia,12,53,-41,favourite won
+2022,2022-12-01,group stage,0,Canada,Morocco,43,22,1-2,0,,Morocco,Canada,22,43,-21,favourite won
+2022,2022-12-01,group stage,0,Croatia,Belgium,15,2,0-0,0,,,,,,,draw
+2022,2022-12-01,group stage,0,Costa Rica,Germany,34,11,2-4,0,,Germany,Costa Rica,11,34,-23,favourite won
+2022,2022-12-01,group stage,0,Japan,Spain,24,6,2-1,0,,Japan,Spain,24,6,18,upset
+2022,2022-12-02,group stage,0,Ghana,Uruguay,60,13,0-2,0,,Uruguay,Ghana,13,60,-47,favourite won
+2022,2022-12-02,group stage,0,South Korea,Portugal,28,9,2-1,0,,South Korea,Portugal,28,9,19,upset
+2022,2022-12-02,group stage,0,Cameroon,Brazil,38,1,1-0,0,,Cameroon,Brazil,38,1,37,upset
+2022,2022-12-02,group stage,0,Serbia,Switzerland,25,16,2-3,0,,Switzerland,Serbia,16,25,-9,favourite won
+2022,2022-12-03,round of 16,1,Netherlands,United States,8,14,3-1,0,,Netherlands,United States,8,14,-6,favourite won
+2022,2022-12-03,round of 16,1,Argentina,Australia,3,39,2-1,0,,Argentina,Australia,3,39,-36,favourite won
+2022,2022-12-04,round of 16,1,France,Poland,4,26,3-1,0,,France,Poland,4,26,-22,favourite won
+2022,2022-12-04,round of 16,1,England,Senegal,5,18,3-0,0,,England,Senegal,5,18,-13,favourite won
+2022,2022-12-05,round of 16,1,Japan,Croatia,24,15,1-1,1,1-3,Croatia,Japan,15,24,-9,favourite won
+2022,2022-12-05,round of 16,1,Brazil,South Korea,1,28,4-1,0,,Brazil,South Korea,1,28,-27,favourite won
+2022,2022-12-06,round of 16,1,Morocco,Spain,22,6,0-0,1,3-0,Morocco,Spain,22,6,16,upset
+2022,2022-12-06,round of 16,1,Portugal,Switzerland,9,16,6-1,0,,Portugal,Switzerland,9,16,-7,favourite won
+2022,2022-12-09,quarter-finals,1,Croatia,Brazil,15,1,1-1,1,4-2,Croatia,Brazil,15,1,14,upset
+2022,2022-12-09,quarter-finals,1,Netherlands,Argentina,8,3,2-2,1,3-4,Argentina,Netherlands,3,8,-5,favourite won
+2022,2022-12-10,quarter-finals,1,Morocco,Portugal,22,9,1-0,0,,Morocco,Portugal,22,9,13,upset
+2022,2022-12-10,quarter-finals,1,England,France,5,4,1-2,0,,France,England,4,5,-1,favourite won
+2022,2022-12-13,semi-finals,1,Argentina,Croatia,3,15,3-0,0,,Argentina,Croatia,3,15,-12,favourite won
+2022,2022-12-14,semi-finals,1,France,Morocco,4,22,2-0,0,,France,Morocco,4,22,-18,favourite won
+2022,2022-12-17,third-place match,1,Croatia,Morocco,15,22,2-1,0,,Croatia,Morocco,15,22,-7,favourite won
+2022,2022-12-18,final,1,Argentina,France,3,4,3-3,1,4-2,Argentina,France,3,4,-1,favourite won
