@@ -1,317 +1,317 @@
-player,club,position,subPosition,dateOfBirth,appearances,minutes,goals,assists,goalsAssists,gaPer90,marketValueEur,marketValueMillions,valueDate
-Erling Haaland,Manchester City,Attack,Centre-Forward,2000-07-21,35,2959,27,8,35,1.065,200000000,200.0,2025-12-09
-Declan Rice,Arsenal FC,Midfield,Central Midfield,1999-01-14,36,3099,4,7,11,0.319,120000000,120.0,2025-12-09
-Bukayo Saka,Arsenal FC,Attack,Right Winger,2001-09-05,31,2226,7,7,14,0.566,120000000,120.0,2026-03-09
-Florian Wirtz,Liverpool FC,Midfield,Attacking Midfield,2003-05-03,33,2390,5,4,9,0.339,110000000,110.0,2025-12-09
-Cole Palmer,Chelsea FC,Midfield,Attacking Midfield,2002-05-06,26,1965,10,1,11,0.504,110000000,110.0,2026-03-09
-Moisés Caicedo,Chelsea FC,Midfield,Defensive Midfield,2001-11-02,33,2802,3,1,4,0.128,110000000,110.0,2025-12-09
-Dominik Szoboszlai,Liverpool FC,Midfield,Attacking Midfield,2000-10-25,36,3233,6,7,13,0.362,100000000,100.0,2026-03-09
-Hugo Ekitiké,Liverpool FC,Attack,Centre-Forward,2002-06-20,28,1811,11,4,15,0.745,90000000,90.0,2026-03-09
-Enzo Fernández,Chelsea FC,Midfield,Central Midfield,2001-01-17,36,3121,10,4,14,0.404,90000000,90.0,2026-03-09
-William Saliba,Arsenal FC,Defender,Centre-Back,2001-03-24,31,2615,1,0,1,0.034,90000000,90.0,2025-12-09
-Ryan Gravenberch,Liverpool FC,Midfield,Defensive Midfield,2002-05-16,36,2996,5,3,8,0.24,90000000,90.0,2025-12-09
-Alexis Mac Allister,Liverpool FC,Midfield,Central Midfield,1998-12-24,37,2663,2,4,6,0.203,80000000,80.0,2026-03-09
-Sandro Tonali,Newcastle United,Midfield,Defensive Midfield,2000-05-08,35,2545,0,2,2,0.071,80000000,80.0,2026-03-09
-Morgan Rogers,Aston Villa,Midfield,Attacking Midfield,2002-07-26,37,3285,10,7,17,0.466,80000000,80.0,2026-03-09
-Bryan Mbeumo,Manchester United,Attack,Right Winger,1999-08-07,33,2625,11,3,14,0.48,80000000,80.0,2026-03-09
-Martín Zubimendi,Arsenal FC,Midfield,Defensive Midfield,1999-02-02,38,3002,5,1,6,0.18,80000000,80.0,2026-03-09
-Phil Foden,Manchester City,Midfield,Attacking Midfield,2000-05-28,33,2085,7,5,12,0.518,80000000,80.0,2025-12-09
-Antoine Semenyo,AFC Bournemouth,Attack,Right Winger,2000-01-07,37,3205,17,4,21,0.59,75000000,75.0,2026-03-09
-Bruno Guimarães,Newcastle United,Midfield,Central Midfield,1997-11-16,29,2460,9,6,15,0.549,75000000,75.0,2025-12-09
-João Pedro,Chelsea FC,Attack,Centre-Forward,2001-09-26,35,2674,15,8,23,0.774,75000000,75.0,2026-03-09
-Gabriel,Arsenal FC,Defender,Centre-Back,1997-12-19,32,2751,3,4,7,0.229,75000000,75.0,2025-12-09
-Jurriën Timber,Arsenal FC,Defender,Right-Back,2001-06-17,30,2457,3,6,9,0.33,70000000,70.0,2025-12-09
-Matheus Cunha,Manchester United,Attack,Centre-Forward,1999-05-27,33,2503,10,4,14,0.503,70000000,70.0,2025-12-09
-Josko Gvardiol,Manchester City,Defender,Centre-Back,2002-01-23,18,1374,2,2,4,0.262,70000000,70.0,2025-12-09
-Cody Gakpo,Liverpool FC,Attack,Left Winger,1999-05-07,36,2749,7,5,12,0.393,65000000,65.0,2026-03-09
-Micky van de Ven,Tottenham Hotspur,Defender,Centre-Back,2001-04-19,35,3043,4,1,5,0.148,65000000,65.0,2025-12-09
-Jérémy Doku,Manchester City,Attack,Left Winger,2002-05-27,30,1786,5,7,12,0.605,65000000,65.0,2025-12-09
-Rayan Cherki,Manchester City,Midfield,Attacking Midfield,2003-08-17,33,1786,4,12,16,0.806,65000000,65.0,2026-03-09
-Marc Guéhi,Crystal Palace,Defender,Centre-Back,2000-07-13,35,3150,3,4,7,0.2,65000000,65.0,2026-03-09
-Martin Ødegaard,Arsenal FC,Midfield,Attacking Midfield,1998-12-17,24,1371,1,7,8,0.525,65000000,65.0,2026-03-09
-Viktor Gyökeres,Arsenal FC,Attack,Centre-Forward,1998-06-04,36,2231,14,1,15,0.605,65000000,65.0,2026-03-09
-Benjamin Sesko,Manchester United,Attack,Centre-Forward,2003-05-31,30,1637,11,1,12,0.66,65000000,65.0,2026-03-09
-Rodri,Manchester City,Midfield,Defensive Midfield,1996-06-22,21,1514,1,0,1,0.059,65000000,65.0,2026-03-09
-Nick Woltemade,Newcastle United,Attack,Centre-Forward,2002-02-14,33,1914,8,3,11,0.517,65000000,65.0,2026-03-09
-Anthony Gordon,Newcastle United,Attack,Left Winger,2001-02-24,26,1814,6,2,8,0.397,60000000,60.0,2025-12-09
-Rúben Dias,Manchester City,Defender,Centre-Back,1997-05-14,26,2140,2,0,2,0.084,60000000,60.0,2025-12-09
-Tijjani Reijnders,Manchester City,Midfield,Central Midfield,1998-07-29,28,1636,5,2,7,0.385,60000000,60.0,2026-03-09
-Morgan Gibbs-White,Nottingham Forest,Midfield,Attacking Midfield,2000-01-27,37,3113,15,4,19,0.549,60000000,60.0,2026-03-09
-Elliot Anderson,Nottingham Forest,Midfield,Central Midfield,2002-11-06,38,3335,4,4,8,0.216,60000000,60.0,2025-12-09
-Reece James,Chelsea FC,Defender,Right-Back,1999-12-08,29,1960,2,5,7,0.321,60000000,60.0,2026-03-09
-Eberechi Eze,Arsenal FC,Midfield,Attacking Midfield,1998-06-29,33,1900,7,2,9,0.426,60000000,60.0,2026-03-09
-Pedro Neto,Chelsea FC,Attack,Right Winger,2000-03-09,34,2643,5,6,11,0.375,60000000,60.0,2025-12-09
-Adam Wharton,Crystal Palace,Midfield,Defensive Midfield,2004-02-06,34,2563,1,5,6,0.211,60000000,60.0,2025-12-09
-Carlos Baleba,Brighton & Hove Albion,Midfield,Defensive Midfield,2004-01-03,31,1662,0,0,0,0.0,55000000,55.0,2026-03-09
-Mohammed Kudus,Tottenham Hotspur,Attack,Right Winger,2000-08-02,19,1546,2,6,8,0.466,55000000,55.0,2025-12-09
-Ibrahima Konaté,Liverpool FC,Defender,Centre-Back,1999-05-25,36,3100,1,0,1,0.029,50000000,50.0,2025-12-09
-Cristian Romero,Tottenham Hotspur,Defender,Centre-Back,1998-04-27,23,1873,4,1,5,0.24,50000000,50.0,2026-03-09
-Nico O'Reilly,Manchester City,Defender,Left-Back,2005-03-21,34,2649,5,3,8,0.272,50000000,50.0,2026-03-09
-Murillo,Nottingham Forest,Defender,Centre-Back,2002-07-04,25,2133,1,0,1,0.042,50000000,50.0,2026-03-09
-Igor Thiago,Brentford FC,Attack,Centre-Forward,2001-06-26,38,3287,22,1,23,0.63,50000000,50.0,2026-03-09
-Marc Cucurella,Chelsea FC,Defender,Left-Back,1998-07-22,34,2710,1,4,5,0.166,50000000,50.0,2025-12-09
-Riccardo Calafiori,Arsenal FC,Defender,Left-Back,2002-05-19,26,1708,1,2,3,0.158,50000000,50.0,2025-12-09
-Noni Madueke,Arsenal FC,Attack,Right Winger,2002-03-10,26,1217,3,1,4,0.296,50000000,50.0,2025-12-09
-Amad Diallo,Manchester United,Attack,Right Winger,2002-07-11,32,2346,2,4,6,0.23,50000000,50.0,2025-12-09
-Leny Yoro,Manchester United,Defender,Centre-Back,2005-11-13,32,1739,0,2,2,0.104,50000000,50.0,2026-03-09
-Iliman Ndiaye,Everton FC,Attack,Right Winger,2000-03-06,32,2789,6,3,9,0.29,50000000,50.0,2026-03-09
-Kobbie Mainoo,Manchester United,Midfield,Central Midfield,2005-04-19,28,1654,1,2,3,0.163,50000000,50.0,2026-03-09
-Xavi Simons,Tottenham Hotspur,Midfield,Attacking Midfield,2003-04-21,28,1757,2,5,7,0.359,50000000,50.0,2026-03-09
-Piero Hincapié,Arsenal FC,Defender,Centre-Back,2002-01-09,25,1792,1,2,3,0.151,50000000,50.0,2025-12-09
-Amadou Onana,Aston Villa,Midfield,Defensive Midfield,2001-08-16,25,1764,2,0,2,0.102,45000000,45.0,2026-03-09
-Jørgen Strand Larsen,Wolverhampton Wanderers,Attack,Centre-Forward,2000-02-06,36,2315,4,1,5,0.194,45000000,45.0,2026-03-09
-Nico González,Manchester City,Midfield,Defensive Midfield,2002-01-03,25,1567,1,0,1,0.057,45000000,45.0,2025-12-09
-Matheus Nunes,Manchester City,Defender,Right-Back,1998-08-27,34,2865,1,7,8,0.251,45000000,45.0,2026-03-09
-Andrey Santos,Chelsea FC,Midfield,Central Midfield,2004-05-03,27,1255,1,0,1,0.072,45000000,45.0,2026-03-09
-Gabriel Martinelli,Arsenal FC,Attack,Left Winger,2001-06-18,30,1073,1,4,5,0.419,45000000,45.0,2025-12-09
-Malick Thiaw,Newcastle United,Defender,Centre-Back,2001-08-08,35,2964,4,0,4,0.121,45000000,45.0,2026-03-09
-Milos Kerkez,Liverpool FC,Defender,Left-Back,2003-11-07,34,2261,2,1,3,0.119,40000000,40.0,2025-12-09
-Alex Scott,AFC Bournemouth,Midfield,Central Midfield,2003-08-21,37,2860,3,1,4,0.126,40000000,40.0,2026-03-09
-Junior Kroupi,AFC Bournemouth,Attack,Centre-Forward,2006-06-23,33,1683,13,0,13,0.695,40000000,40.0,2026-03-09
-Boubacar Kamara,Aston Villa,Midfield,Defensive Midfield,1999-11-23,18,1418,1,3,4,0.254,40000000,40.0,2025-12-09
-Ezri Konsa,Aston Villa,Defender,Centre-Back,1997-10-23,34,3036,0,0,0,0.0,40000000,40.0,2026-03-09
-Tino Livramento,Newcastle United,Defender,Right-Back,2002-11-12,17,1328,0,1,1,0.068,40000000,40.0,2025-12-09
-Anthony Elanga,Newcastle United,Attack,Right Winger,2002-04-27,32,1313,0,1,1,0.069,40000000,40.0,2026-03-09
-Yankuba Minteh,Brighton & Hove Albion,Attack,Right Winger,2004-07-22,34,2401,3,4,7,0.262,40000000,40.0,2025-12-09
-Pedro Porro,Tottenham Hotspur,Defender,Right-Back,1999-09-13,34,2798,1,2,3,0.096,40000000,40.0,2025-12-09
-Lucas Bergvall,Tottenham Hotspur,Midfield,Central Midfield,2006-02-02,23,967,1,3,4,0.372,40000000,40.0,2025-12-09
-Rayan Aït-Nouri,Manchester City,Defender,Left-Back,2001-06-06,17,976,0,2,2,0.184,40000000,40.0,2025-12-09
-Trevoh Chalobah,Chelsea FC,Defender,Centre-Back,1999-07-05,34,2782,3,0,3,0.097,40000000,40.0,2026-03-09
-Maxence Lacroix,Crystal Palace,Defender,Centre-Back,2000-04-06,35,3087,1,2,3,0.087,40000000,40.0,2026-03-09
-Bruno Fernandes,Manchester United,Midfield,Attacking Midfield,1994-09-08,35,3068,9,21,30,0.88,40000000,40.0,2025-12-09
-Matthijs de Ligt,Manchester United,Defender,Centre-Back,1999-08-12,13,1170,1,0,1,0.077,40000000,40.0,2025-12-09
-Alejandro Garnacho,Chelsea FC,Attack,Left Winger,2004-07-01,24,1268,1,4,5,0.355,40000000,40.0,2026-03-09
-Lisandro Martínez,Manchester United,Defender,Centre-Back,1998-01-18,18,1231,0,0,0,0.0,40000000,40.0,2026-03-09
-Rayan,AFC Bournemouth,Attack,Right Winger,2006-08-03,15,1120,5,2,7,0.562,40000000,40.0,2026-03-09
-Curtis Jones,Liverpool FC,Midfield,Central Midfield,2001-01-30,34,1930,1,2,3,0.14,35000000,35.0,2026-03-09
-Jeremie Frimpong,Liverpool FC,Defender,Right-Back,2000-12-10,21,1040,0,2,2,0.173,35000000,35.0,2026-03-09
-Evanilson,AFC Bournemouth,Attack,Centre-Forward,1999-10-06,36,2762,6,3,9,0.293,35000000,35.0,2026-03-09
-Youri Tielemans,Aston Villa,Midfield,Central Midfield,1997-05-07,25,1863,0,4,4,0.193,35000000,35.0,2025-12-09
-Jan Paul van Hecke,Brighton & Hove Albion,Defender,Centre-Back,2000-06-08,36,3211,3,3,6,0.168,35000000,35.0,2025-12-09
-Jarrod Bowen,West Ham United,Attack,Right Winger,1996-12-20,38,3409,9,11,20,0.528,35000000,35.0,2025-12-09
-Dominic Solanke,Tottenham Hotspur,Attack,Centre-Forward,1997-09-14,15,1001,3,0,3,0.27,35000000,35.0,2025-12-09
-Brennan Johnson,Crystal Palace,Attack,Right Winger,2001-05-23,34,1723,2,1,3,0.157,35000000,35.0,2025-12-09
-Archie Gray,Tottenham Hotspur,Midfield,Defensive Midfield,2006-03-12,24,1480,2,2,4,0.243,35000000,35.0,2025-12-09
-João Gomes,Wolverhampton Wanderers,Midfield,Central Midfield,2001-02-12,35,2835,1,1,2,0.063,35000000,35.0,2026-03-09
-Abdukodir Khusanov,Manchester City,Defender,Centre-Back,2004-02-29,21,1429,0,0,0,0.0,35000000,35.0,2025-12-09
-Dan Ndoye,Nottingham Forest,Attack,Right Winger,2000-10-25,24,1176,1,1,2,0.153,35000000,35.0,2026-03-09
-Kevin Schade,Brentford FC,Attack,Left Winger,2001-11-27,35,2758,8,4,12,0.392,35000000,35.0,2025-12-09
-Michael Kayode,Brentford FC,Defender,Right-Back,2004-07-10,37,3264,1,1,2,0.055,35000000,35.0,2026-03-09
-Ismaïla Sarr,Crystal Palace,Attack,Right Winger,1998-02-25,28,2177,9,1,10,0.413,35000000,35.0,2025-12-09
-Jean-Philippe Mateta,Crystal Palace,Attack,Centre-Forward,1997-06-28,32,2223,12,0,12,0.486,35000000,35.0,2026-03-09
-Malo Gusto,Chelsea FC,Defender,Right-Back,2003-05-19,34,2268,2,3,5,0.198,35000000,35.0,2025-12-09
-Patrick Dorgu,Manchester United,Attack,Left Winger,2004-10-26,26,1445,4,4,8,0.498,35000000,35.0,2026-03-09
-James Garner,Everton FC,Midfield,Defensive Midfield,2001-03-13,38,3414,2,7,9,0.237,35000000,35.0,2026-03-09
-Jorrel Hato,Chelsea FC,Defender,Left-Back,2006-03-07,22,1143,0,0,0,0.0,35000000,35.0,2025-12-09
-Cristhian Mosquera,Arsenal FC,Defender,Centre-Back,2004-06-27,20,989,0,0,0,0.0,35000000,35.0,2025-12-09
-Dango Ouattara,Brentford FC,Attack,Right Winger,2002-02-11,32,2282,7,8,15,0.592,35000000,35.0,2025-12-09
-Jacob Ramsey,Newcastle United,Midfield,Central Midfield,2001-05-28,28,1445,2,3,5,0.311,35000000,35.0,2025-12-09
-Lewis Hall,Newcastle United,Defender,Left-Back,2004-09-08,30,2180,1,1,2,0.083,35000000,35.0,2026-03-09
-Sven Botman,Newcastle United,Defender,Centre-Back,2000-01-12,25,1839,1,1,2,0.098,35000000,35.0,2025-12-09
-Destiny Udogie,Tottenham Hotspur,Defender,Left-Back,2002-11-28,20,1342,0,1,1,0.067,35000000,35.0,2026-03-09
-Yéremy Pino,Crystal Palace,Attack,Right Winger,2002-10-20,34,2092,2,2,4,0.172,35000000,35.0,2025-12-09
-Mateus Fernandes,West Ham United,Midfield,Central Midfield,2004-07-10,36,3026,3,4,7,0.208,35000000,35.0,2026-03-09
-Conor Gallagher,Tottenham Hotspur,Midfield,Central Midfield,2000-02-06,16,1191,1,1,2,0.151,35000000,35.0,2025-12-12
-Harvey Barnes,Newcastle United,Attack,Left Winger,1997-12-09,37,1961,7,1,8,0.367,32000000,32.0,2025-12-09
-Lucas Paquetá,West Ham United,Midfield,Attacking Midfield,1997-08-27,18,1522,4,1,5,0.296,32000000,32.0,2026-05-26
-Habib Diarra,Sunderland AFC,Midfield,Central Midfield,2004-01-03,20,1409,2,3,5,0.319,32000000,32.0,2025-12-09
-Pape Matar Sarr,Tottenham Hotspur,Midfield,Central Midfield,2002-09-14,26,1389,2,4,6,0.389,32000000,32.0,2026-03-09
-Sepp van den Berg,Brentford FC,Defender,Centre-Back,2001-12-20,32,2761,0,2,2,0.065,32000000,32.0,2026-03-09
-Liam Delap,Chelsea FC,Attack,Centre-Forward,2003-02-08,28,1101,1,1,2,0.163,32000000,32.0,2026-03-09
-Kiernan Dewsbury-Hall,Everton FC,Midfield,Central Midfield,1998-09-06,31,2638,8,6,14,0.478,32000000,32.0,2026-03-09
-Mohamed Salah,Liverpool FC,Attack,Right Winger,1992-06-15,27,2150,7,7,14,0.586,30000000,30.0,2025-12-09
-Bafodé Diakité,AFC Bournemouth,Defender,Centre-Back,2001-01-06,18,1275,0,0,0,0.0,30000000,30.0,2026-03-09
-Ollie Watkins,Aston Villa,Attack,Centre-Forward,1995-12-30,37,2854,16,3,19,0.599,30000000,30.0,2025-12-09
-Joelinton,Newcastle United,Midfield,Central Midfield,1996-08-14,27,1956,2,1,3,0.138,30000000,30.0,2025-12-09
-Ferdi Kadıoğlu,Brighton & Hove Albion,Defender,Left-Back,1999-10-07,37,3134,1,0,1,0.029,30000000,30.0,2026-03-09
-Georginio Rutter,Brighton & Hove Albion,Attack,Centre-Forward,2002-04-20,32,1791,3,4,7,0.352,30000000,30.0,2026-03-09
-Yasin Ayari,Brighton & Hove Albion,Midfield,Central Midfield,2003-10-06,29,1925,3,3,6,0.281,30000000,30.0,2025-12-09
-Noah Sadiki,Sunderland AFC,Midfield,Central Midfield,2004-12-17,33,2896,0,1,1,0.031,30000000,30.0,2026-03-09
-Djed Spence,Tottenham Hotspur,Defender,Left-Back,2000-08-09,30,2056,0,0,0,0.0,30000000,30.0,2026-03-09
-Oscar Bobb,Fulham FC,Attack,Right Winger,2003-07-12,23,1037,0,1,1,0.087,30000000,30.0,2026-03-09
-Callum Hudson-Odoi,Nottingham Forest,Attack,Left Winger,2000-11-07,30,1848,3,4,7,0.341,30000000,30.0,2025-12-09
-Nikola Milenković,Nottingham Forest,Defender,Centre-Back,1997-10-12,38,3375,0,0,0,0.0,30000000,30.0,2025-12-09
-Nathan Collins,Brentford FC,Defender,Centre-Back,2001-04-30,35,2972,1,2,3,0.091,30000000,30.0,2026-03-09
-Yegor Yarmolyuk,Brentford FC,Midfield,Central Midfield,2004-03-01,37,2667,1,2,3,0.101,30000000,30.0,2026-03-09
-Mikel Merino,Arsenal FC,Midfield,Central Midfield,1996-06-22,22,1027,4,3,7,0.613,30000000,30.0,2025-12-09
-Mason Mount,Manchester United,Midfield,Attacking Midfield,1999-01-10,23,1017,3,0,3,0.265,30000000,30.0,2026-03-09
-Diogo Dalot,Manchester United,Defender,Right-Back,1999-03-18,34,2616,1,3,4,0.138,30000000,30.0,2026-03-09
-Thierno Barry,Everton FC,Attack,Centre-Forward,2002-10-21,38,1915,8,0,8,0.376,30000000,30.0,2025-12-09
-Justin Kluivert,AFC Bournemouth,Midfield,Attacking Midfield,1999-05-05,20,953,2,0,2,0.189,30000000,30.0,2026-03-09
-Ian Maatsen,Aston Villa,Defender,Left-Back,2002-03-10,30,1599,0,2,2,0.113,30000000,30.0,2026-03-09
-Mikkel Damsgaard,Brentford FC,Midfield,Attacking Midfield,2000-07-03,33,2058,4,4,8,0.35,30000000,30.0,2025-12-09
-Omari Hutchinson,Nottingham Forest,Midfield,Attacking Midfield,2003-10-30,31,1684,1,7,8,0.428,30000000,30.0,2025-12-09
-Conor Bradley,Liverpool FC,Defender,Right-Back,2003-07-09,15,933,0,2,2,0.193,30000000,30.0,2025-12-09
-Crysencio Summerville,West Ham United,Attack,Left Winger,2001-10-30,31,2484,5,4,9,0.326,30000000,30.0,2026-03-09
-Kevin,Fulham FC,Attack,Left Winger,2003-01-04,26,1038,1,2,3,0.26,30000000,30.0,2025-12-09
-Calvin Bassey,Fulham FC,Defender,Centre-Back,1999-12-31,30,2532,1,1,2,0.071,28000000,28.0,2025-12-09
-El Hadji Malick Diouf,West Ham United,Defender,Left-Back,2004-12-28,32,2711,0,5,5,0.166,28000000,28.0,2025-12-09
-Richarlison,Tottenham Hotspur,Attack,Centre-Forward,1997-05-10,32,1960,11,4,15,0.689,28000000,28.0,2025-12-09
-Wesley Fofana,Chelsea FC,Defender,Centre-Back,2000-12-17,25,1726,0,1,1,0.052,28000000,28.0,2025-12-09
-Evann Guessand,Aston Villa,Attack,Right Winger,2001-07-01,21,916,1,1,2,0.197,28000000,28.0,2025-12-09
-Taty Castellanos,West Ham United,Attack,Centre-Forward,1998-10-03,18,1396,6,0,6,0.387,28000000,28.0,2026-03-09
-Bernardo Silva,Manchester City,Midfield,Attacking Midfield,1994-08-10,38,2888,2,4,6,0.187,27000000,27.0,2025-12-09
-Daniel Muñoz,Crystal Palace,Defender,Right-Back,1996-05-26,29,2404,4,3,7,0.262,27000000,27.0,2025-12-09
-Tyler Adams,AFC Bournemouth,Midfield,Defensive Midfield,1999-02-14,25,1779,2,2,4,0.202,25000000,25.0,2025-12-09
-Adrien Truffert,AFC Bournemouth,Defender,Left-Back,2001-11-20,38,3380,1,5,6,0.16,25000000,25.0,2026-03-09
-Lewis Miley,Newcastle United,Midfield,Central Midfield,2006-05-01,23,1494,1,4,5,0.301,25000000,25.0,2026-03-09
-Alex Iwobi,Fulham FC,Attack,Left Winger,1996-05-03,29,2436,4,3,7,0.259,25000000,25.0,2025-12-09
-Joachim Andersen,Fulham FC,Defender,Centre-Back,1996-05-31,33,2877,0,1,1,0.031,25000000,25.0,2025-12-09
-Harry Wilson,Fulham FC,Attack,Right Winger,1997-03-22,36,2694,10,7,17,0.568,25000000,25.0,2026-03-09
-Sander Berge,Fulham FC,Midfield,Defensive Midfield,1998-02-14,35,2911,0,1,1,0.031,25000000,25.0,2025-12-09
-Mats Wieffer,Brighton & Hove Albion,Defender,Right-Back,1999-11-16,26,1908,2,3,5,0.236,25000000,25.0,2025-12-09
-Kaoru Mitoma,Brighton & Hove Albion,Attack,Left Winger,1997-05-20,25,1722,3,1,4,0.209,25000000,25.0,2026-03-09
-Rodrigo Muniz,Fulham FC,Attack,Centre-Forward,2001-05-04,21,997,1,1,2,0.181,25000000,25.0,2025-12-09
-Diego Gómez,Brighton & Hove Albion,Midfield,Central Midfield,2003-03-27,32,2139,5,1,6,0.252,25000000,25.0,2025-12-09
-Enzo Le Fée,Sunderland AFC,Midfield,Central Midfield,2000-02-03,36,2936,5,6,11,0.337,25000000,25.0,2026-03-09
-Chemsdine Talbi,Sunderland AFC,Attack,Right Winger,2005-05-09,28,1564,4,2,6,0.345,25000000,25.0,2026-03-09
-Lesley Ugochukwu,Burnley FC,Midfield,Defensive Midfield,2004-03-26,35,2351,3,2,5,0.191,25000000,25.0,2025-12-09
-Mathys Tel,Tottenham Hotspur,Attack,Centre-Forward,2005-04-27,31,1342,4,1,5,0.335,25000000,25.0,2026-03-09
-Maxime Estève,Burnley FC,Defender,Centre-Back,2002-05-26,34,2938,0,0,0,0.0,25000000,25.0,2025-12-09
-André,Wolverhampton Wanderers,Midfield,Defensive Midfield,2001-07-16,35,2766,1,0,1,0.033,25000000,25.0,2026-03-09
-Neco Williams,Nottingham Forest,Defender,Left-Back,2001-04-13,37,3206,2,3,5,0.14,25000000,25.0,2025-12-09
-Keane Lewis-Potter,Brentford FC,Midfield,Left Midfield,2001-02-22,36,1970,3,3,6,0.274,25000000,25.0,2026-03-09
-Chris Richards,Crystal Palace,Defender,Centre-Back,2000-03-28,33,2826,1,0,1,0.032,25000000,25.0,2025-12-09
-Tyrick Mitchell,Crystal Palace,Defender,Left-Back,1999-09-01,38,3255,1,2,3,0.083,25000000,25.0,2025-12-09
-Jack Grealish,Everton FC,Attack,Left Winger,1995-09-10,20,1632,2,6,8,0.441,25000000,25.0,2025-12-09
-Anton Stach,Leeds United,Midfield,Defensive Midfield,1998-11-15,29,2378,5,3,8,0.303,25000000,25.0,2026-03-09
-Ethan Ampadu,Leeds United,Midfield,Defensive Midfield,2000-09-14,35,3123,1,1,2,0.058,25000000,25.0,2026-03-09
-Antonee Robinson,Fulham FC,Defender,Left-Back,1997-08-08,22,1492,1,0,1,0.06,25000000,25.0,2026-03-09
-Vitaliy Mykolenko,Everton FC,Defender,Left-Back,1999-05-29,33,2961,0,1,1,0.03,25000000,25.0,2025-12-09
-Brian Brobbey,Sunderland AFC,Attack,Centre-Forward,2002-02-01,31,1934,7,1,8,0.372,25000000,25.0,2026-03-09
-Marcus Tavernier,AFC Bournemouth,Midfield,Attacking Midfield,1999-03-22,34,2743,7,4,11,0.361,23000000,23.0,2026-03-09
-Jean-Clair Todibo,West Ham United,Defender,Centre-Back,1999-12-30,23,1819,0,1,1,0.049,23000000,23.0,2025-12-09
-Marcos Senesi,AFC Bournemouth,Defender,Centre-Back,1997-05-10,37,3290,0,5,5,0.137,22000000,22.0,2025-12-09
-Matty Cash,Aston Villa,Defender,Right-Back,1997-08-07,35,3022,3,3,6,0.179,22000000,22.0,2025-12-09
-Emile Smith Rowe,Fulham FC,Midfield,Attacking Midfield,2000-07-28,37,1928,3,0,3,0.14,22000000,22.0,2025-12-09
-Maxim De Cuyper,Brighton & Hove Albion,Defender,Left-Back,2000-12-22,30,1414,2,3,5,0.318,22000000,22.0,2025-12-09
-Aaron Wan-Bissaka,West Ham United,Defender,Right-Back,1997-11-26,25,2084,0,3,3,0.13,22000000,22.0,2025-12-09
-Trai Hume,Sunderland AFC,Defender,Right-Back,2002-03-18,38,3039,2,1,3,0.089,22000000,22.0,2026-03-09
-Rodrigo Bentancur,Tottenham Hotspur,Midfield,Defensive Midfield,1997-06-25,26,1892,1,1,2,0.095,22000000,22.0,2026-03-09
-Ibrahim Sangaré,Nottingham Forest,Midfield,Defensive Midfield,1997-12-02,28,2080,2,2,4,0.173,22000000,22.0,2025-12-09
-Igor Jesus,Nottingham Forest,Attack,Centre-Forward,2001-02-25,37,2315,6,4,10,0.389,22000000,22.0,2026-03-09
-Pascal Struijk,Leeds United,Defender,Centre-Back,1999-08-11,34,2937,0,1,1,0.031,22000000,22.0,2026-03-09
-Pau Torres,Aston Villa,Defender,Centre-Back,1997-01-16,21,1676,0,0,0,0.0,22000000,22.0,2026-03-09
-Jack Hinshelwood,Brighton & Hove Albion,Midfield,Defensive Midfield,2005-04-11,27,1751,4,4,8,0.411,22000000,22.0,2025-12-09
-Dominic Calvert-Lewin,Leeds United,Attack,Centre-Forward,1997-03-16,35,2730,14,1,15,0.495,22000000,22.0,2026-03-09
-Álex Jiménez,AFC Bournemouth,Defender,Right-Back,2005-05-08,31,2327,1,0,1,0.039,22000000,22.0,2026-03-09
-Ladislav Krejci,Wolverhampton Wanderers,Defender,Centre-Back,1999-04-20,28,2361,2,1,3,0.114,22000000,22.0,2025-12-09
-Tolu Arokodare,Wolverhampton Wanderers,Attack,Centre-Forward,2000-11-23,33,1408,3,1,4,0.256,22000000,22.0,2025-12-09
-Randal Kolo Muani,Tottenham Hotspur,Attack,Centre-Forward,1998-12-05,30,1669,1,1,2,0.108,22000000,22.0,2026-03-09
-Josh King,Fulham FC,Midfield,Attacking Midfield,2007-01-03,32,1304,1,2,3,0.207,20000000,20.0,2025-12-09
-Dan Ballard,Sunderland AFC,Defender,Centre-Back,1999-09-22,29,2148,2,2,4,0.168,20000000,20.0,2026-03-09
-Wilson Odobert,Tottenham Hotspur,Attack,Left Winger,2004-11-28,24,981,0,2,2,0.183,20000000,20.0,2026-03-09
-Toti,Wolverhampton Wanderers,Defender,Centre-Back,1999-01-16,19,1427,0,0,0,0.0,20000000,20.0,2026-03-09
-Ola Aina,Nottingham Forest,Defender,Right-Back,1996-10-08,18,1590,0,0,0,0.0,20000000,20.0,2025-12-09
-Gabriel Gudmundsson,Leeds United,Defender,Left-Back,1999-04-29,32,2639,0,0,0,0.0,20000000,20.0,2026-03-09
-Beto,Everton FC,Attack,Centre-Forward,1998-01-31,37,1565,9,1,10,0.575,20000000,20.0,2025-12-09
-Kevin Danso,Tottenham Hotspur,Defender,Centre-Back,1998-09-19,24,1491,0,0,0,0.0,20000000,20.0,2026-03-09
-Amine Adli,AFC Bournemouth,Attack,Left Winger,2000-05-10,31,1082,3,2,5,0.416,20000000,20.0,2025-12-09
-Leandro Trossard,Arsenal FC,Attack,Left Winger,1994-12-04,31,2008,6,6,12,0.538,20000000,20.0,2025-12-09
-Ayden Heaven,Manchester United,Defender,Centre-Back,2006-09-22,17,923,0,1,1,0.098,20000000,20.0,2026-03-09
-Ryan Sessegnon,Fulham FC,Defender,Left-Back,2000-05-18,27,1822,3,3,6,0.296,20000000,20.0,2025-12-09
-Dwight McNeil,Everton FC,Attack,Left Winger,1999-11-22,22,1169,0,1,1,0.077,20000000,20.0,2025-12-09
-Noussair Mazraoui,Manchester United,Defender,Right-Back,1997-11-14,20,984,0,0,0,0.0,20000000,20.0,2026-03-09
-Lutsharel Geertruida,Sunderland AFC,Defender,Right-Back,2000-07-18,28,1685,0,0,0,0.0,20000000,20.0,2025-12-09
-Florentino,Burnley FC,Midfield,Defensive Midfield,1999-08-19,31,2114,0,2,2,0.085,20000000,20.0,2026-03-09
-Douglas Luiz,Aston Villa,Midfield,Central Midfield,1998-05-09,21,922,1,0,1,0.098,20000000,20.0,2026-03-09
-Jaydee Canvot,Crystal Palace,Defender,Centre-Back,2006-07-29,20,1334,0,0,0,0.0,20000000,20.0,2025-12-09
-Mateus Mané,Wolverhampton Wanderers,Midfield,Attacking Midfield,2007-09-16,27,1790,3,2,5,0.251,20000000,20.0,2026-03-09
-Virgil van Dijk,Liverpool FC,Defender,Centre-Back,1991-07-08,38,3420,6,0,6,0.158,18000000,18.0,2025-12-09
-Wilson Isidor,Sunderland AFC,Attack,Centre-Forward,2000-08-27,32,1159,6,0,6,0.466,18000000,18.0,2025-12-09
-João Palhinha,Tottenham Hotspur,Midfield,Defensive Midfield,1995-07-09,33,2198,5,2,7,0.287,18000000,18.0,2026-03-09
-Quilindschy Hartman,Burnley FC,Defender,Left-Back,2001-11-14,21,1830,0,5,5,0.246,18000000,18.0,2025-12-09
-Jaidon Anthony,Burnley FC,Attack,Left Winger,1999-12-01,37,2735,8,4,12,0.395,18000000,18.0,2026-03-09
-Brenden Aaronson,Leeds United,Midfield,Attacking Midfield,2000-10-22,37,2470,4,5,9,0.328,18000000,18.0,2026-03-09
-Jake O'Brien,Everton FC,Defender,Right-Back,2001-05-15,37,3124,1,1,2,0.058,18000000,18.0,2026-03-09
-Noah Okafor,Leeds United,Attack,Left Winger,2000-05-24,28,1569,8,1,9,0.516,18000000,18.0,2025-12-09
-Emiliano Buendía,Aston Villa,Attack,Left Winger,1996-12-25,36,1760,6,2,8,0.409,18000000,18.0,2025-12-09
-Kristoffer Ajer,Brentford FC,Defender,Centre-Back,1998-04-17,27,1809,0,1,1,0.05,18000000,18.0,2026-03-09
-Nordi Mukiele,Sunderland AFC,Defender,Right-Back,1997-11-01,32,2787,3,4,7,0.226,18000000,18.0,2026-03-09
-Nicolò Savona,Nottingham Forest,Defender,Right-Back,2003-03-19,14,1026,2,0,2,0.175,18000000,18.0,2026-03-09
-Vitaly Janelt,Brentford FC,Midfield,Defensive Midfield,1998-05-10,25,1437,1,4,5,0.313,18000000,18.0,2025-12-09
-Jaka Bijol,Leeds United,Defender,Centre-Back,1999-02-05,25,1893,1,2,3,0.143,18000000,18.0,2025-12-09
-Soungoutou Magassa,West Ham United,Midfield,Defensive Midfield,2003-10-08,22,979,1,0,1,0.092,17000000,17.0,2025-12-09
-Maximilian Kilman,West Ham United,Defender,Centre-Back,1997-05-23,21,1558,0,0,0,0.0,16000000,16.0,2026-03-09
-Hannibal,Burnley FC,Midfield,Attacking Midfield,2003-01-21,27,1231,1,4,5,0.366,16000000,16.0,2026-03-09
-Jean-Ricner Bellegarde,Wolverhampton Wanderers,Midfield,Central Midfield,1998-06-27,26,1250,1,1,2,0.144,16000000,16.0,2025-12-09
-Emmanuel Agbadou,Wolverhampton Wanderers,Defender,Centre-Back,1997-06-17,14,1101,0,0,0,0.0,16000000,16.0,2026-05-21
-Sean Longstaff,Leeds United,Midfield,Central Midfield,1997-10-30,23,1006,2,2,4,0.358,16000000,16.0,2026-03-09
-Joe Willock,Newcastle United,Midfield,Central Midfield,1999-08-20,24,980,0,2,2,0.184,16000000,16.0,2025-12-09
-Nicolás Domínguez,Nottingham Forest,Midfield,Central Midfield,1998-06-28,27,1177,1,1,2,0.153,16000000,16.0,2025-12-09
-James Hill,AFC Bournemouth,Defender,Centre-Back,2002-01-10,29,2104,0,3,3,0.128,15000000,15.0,2026-03-09
-John McGinn,Aston Villa,Midfield,Central Midfield,1994-10-18,30,2158,5,5,10,0.417,15000000,15.0,2025-12-09
-Jacob Murphy,Newcastle United,Attack,Right Winger,1995-02-24,33,1620,3,2,5,0.278,15000000,15.0,2025-12-09
-Omar Alderete,Sunderland AFC,Defender,Centre-Back,1996-12-26,33,2802,1,1,2,0.064,15000000,15.0,2026-03-09
-Loum Tchaouna,Burnley FC,Attack,Right Winger,2003-09-08,29,1270,2,1,3,0.213,15000000,15.0,2025-12-09
-Jhon Arias,Wolverhampton Wanderers,Attack,Right Winger,1997-09-21,23,1124,1,0,1,0.08,15000000,15.0,2026-05-26
-Rodrigo Gomes,Wolverhampton Wanderers,Midfield,Left Midfield,2003-07-07,22,958,3,0,3,0.282,15000000,15.0,2025-12-09
-Rico Henry,Brentford FC,Defender,Left-Back,1997-07-08,25,1329,0,0,0,0.0,15000000,15.0,2025-12-09
-Joe Rodon,Leeds United,Defender,Centre-Back,1997-10-22,35,2954,2,0,2,0.061,15000000,15.0,2026-03-09
-Tim Iroegbunam,Everton FC,Midfield,Central Midfield,2003-06-30,29,1486,0,3,3,0.182,15000000,15.0,2026-03-09
-Lamare Bogarde,Aston Villa,Midfield,Defensive Midfield,2004-01-05,28,1048,0,0,0,0.0,15000000,15.0,2026-03-09
-Konstantinos Mavropanos,West Ham United,Defender,Centre-Back,1997-12-11,31,2532,3,0,3,0.107,15000000,15.0,2025-12-09
-Bashir Humphreys,Burnley FC,Defender,Centre-Back,2003-03-15,20,1578,0,2,2,0.114,15000000,15.0,2026-03-09
-Samuel Chukwueze,Fulham FC,Attack,Right Winger,1999-05-22,23,1074,3,4,7,0.587,15000000,15.0,2026-03-09
-Axel Disasi,West Ham United,Defender,Centre-Back,1998-03-11,14,1255,0,0,0,0.0,15000000,15.0,2025-12-09
-David Brooks,AFC Bournemouth,Attack,Right Winger,1997-07-08,31,1199,1,3,4,0.3,14000000,14.0,2026-03-09
-Morato,Nottingham Forest,Defender,Centre-Back,2001-06-30,21,1341,1,0,1,0.067,14000000,14.0,2025-12-09
-Kyle Walker-Peters,West Ham United,Defender,Right-Back,1997-04-13,23,1380,1,0,1,0.065,13000000,13.0,2025-12-09
-Saša Lukić,Fulham FC,Midfield,Central Midfield,1996-08-13,26,1734,1,3,4,0.208,12000000,12.0,2025-12-09
-Tomáš Souček,West Ham United,Midfield,Defensive Midfield,1995-02-27,35,2199,5,0,5,0.205,12000000,12.0,2025-12-09
-Zian Flemming,Burnley FC,Attack,Centre-Forward,1998-08-01,29,1776,11,0,11,0.557,12000000,12.0,2026-03-09
-Hugo Bueno,Wolverhampton Wanderers,Defender,Left-Back,2002-09-18,35,2366,1,2,3,0.114,12000000,12.0,2026-03-09
-Mathias Jensen,Brentford FC,Midfield,Central Midfield,1996-01-01,36,2252,3,1,4,0.16,12000000,12.0,2025-12-09
-Ilia Gruev,Leeds United,Midfield,Defensive Midfield,2000-05-06,23,1324,0,3,3,0.204,12000000,12.0,2026-03-09
-Jayden Bogle,Leeds United,Defender,Right-Back,2000-07-27,34,2805,1,4,5,0.16,12000000,12.0,2026-03-09
-Jackson Tchatchoua,Wolverhampton Wanderers,Defender,Right-Back,2001-09-14,31,1837,0,1,1,0.049,12000000,12.0,2025-12-09
-James Justin,Leeds United,Defender,Right-Back,1998-02-23,29,1896,2,1,3,0.142,12000000,12.0,2025-12-09
-Daichi Kamada,Crystal Palace,Midfield,Attacking Midfield,1996-08-05,28,1909,0,1,1,0.047,12000000,12.0,2025-12-09
-Yerson Mosquera,Wolverhampton Wanderers,Defender,Centre-Back,2001-05-02,27,2143,0,0,0,0.0,12000000,12.0,2026-03-09
-Kenny Tete,Fulham FC,Defender,Right-Back,1995-10-09,22,1795,1,0,1,0.05,11000000,11.0,2025-12-09
-Andrew Robertson,Liverpool FC,Defender,Left-Back,1994-03-11,24,1172,1,0,1,0.077,10000000,10.0,2026-03-09
-Timothy Castagne,Fulham FC,Defender,Right-Back,1995-12-05,30,1842,0,0,0,0.0,10000000,10.0,2025-12-09
-Granit Xhaka,Sunderland AFC,Midfield,Defensive Midfield,1992-09-27,34,2901,1,6,7,0.217,10000000,10.0,2025-12-09
-Lyle Foster,Burnley FC,Attack,Centre-Forward,2000-09-03,26,1372,3,2,5,0.328,10000000,10.0,2025-12-09
-David Møller Wolfe,Wolverhampton Wanderers,Defender,Left-Back,2002-04-23,22,1048,0,2,2,0.172,10000000,10.0,2025-12-09
-Harry Maguire,Manchester United,Defender,Centre-Back,1993-03-05,23,1655,1,2,3,0.163,10000000,10.0,2025-12-09
-Luke Shaw,Manchester United,Defender,Left-Back,1995-07-12,38,3233,1,1,2,0.056,10000000,10.0,2025-12-09
-Lukas Nmecha,Leeds United,Attack,Centre-Forward,1998-12-14,31,1073,6,1,7,0.587,10000000,10.0,2026-03-09
-Ao Tanaka,Leeds United,Midfield,Central Midfield,1998-09-10,28,1318,2,0,2,0.137,10000000,10.0,2025-12-09
-Freddie Potts,West Ham United,Midfield,Defensive Midfield,2003-09-12,22,1167,0,1,1,0.077,10000000,10.0,2026-03-09
-Santiago Bueno,Wolverhampton Wanderers,Defender,Centre-Back,1998-11-09,29,2553,3,2,5,0.176,10000000,10.0,2025-12-09
-Ryan Christie,AFC Bournemouth,Midfield,Central Midfield,1995-02-22,26,986,2,0,2,0.183,9000000,9.0,2025-12-09
-Lucas Digne,Aston Villa,Defender,Left-Back,1993-07-20,31,1852,0,6,6,0.292,8000000,8.0,2025-12-09
-Jorge Cuenca,Fulham FC,Defender,Centre-Back,1999-11-17,15,938,0,0,0,0.0,8000000,8.0,2026-03-09
-Marcus Edwards,Burnley FC,Attack,Right Winger,1998-12-03,23,1065,1,3,4,0.338,8000000,8.0,2025-12-09
-Hee-chan Hwang,Wolverhampton Wanderers,Attack,Centre-Forward,1996-01-26,26,1455,2,2,4,0.247,8000000,8.0,2026-03-09
-Jefferson Lerma,Crystal Palace,Midfield,Defensive Midfield,1994-10-25,31,1724,0,4,4,0.209,8000000,8.0,2025-12-09
-Casemiro,Manchester United,Midfield,Defensive Midfield,1992-02-23,34,2589,9,2,11,0.382,8000000,8.0,2025-12-09
-Adam Armstrong,Wolverhampton Wanderers,Attack,Centre-Forward,1997-02-10,14,1147,2,2,4,0.314,8000000,8.0,2026-03-09
-James Tarkowski,Everton FC,Defender,Centre-Back,1992-11-19,37,3330,2,3,5,0.135,7000000,7.0,2025-12-09
-Fabian Schär,Newcastle United,Defender,Centre-Back,1991-12-20,16,1091,0,0,0,0.0,6000000,6.0,2025-12-09
-James Ward-Prowse,Burnley FC,Midfield,Central Midfield,1994-11-01,18,1097,0,1,1,0.082,6000000,6.0,2025-12-09
-Josh Cullen,Burnley FC,Midfield,Central Midfield,1996-04-07,18,1520,2,2,4,0.237,6000000,6.0,2026-03-09
-Hjalmar Ekdal,Burnley FC,Defender,Centre-Back,1998-10-21,19,1540,0,0,0,0.0,6000000,6.0,2025-12-09
-Chris Wood,Nottingham Forest,Attack,Centre-Forward,1991-12-07,15,907,3,0,3,0.298,6000000,6.0,2026-03-09
-Will Hughes,Crystal Palace,Midfield,Central Midfield,1995-04-17,31,1568,0,0,0,0.0,6000000,6.0,2025-12-09
-Victor Lindelöf,Aston Villa,Defender,Centre-Back,1994-07-17,17,944,0,1,1,0.095,6000000,6.0,2025-12-09
-Dan Burn,Newcastle United,Defender,Centre-Back,1992-05-09,29,2199,1,3,4,0.164,5000000,5.0,2025-12-09
-Callum Wilson,West Ham United,Attack,Centre-Forward,1992-02-27,32,1242,7,1,8,0.58,5000000,5.0,2025-12-09
-Reinildo Mandava,Sunderland AFC,Defender,Left-Back,1994-01-21,25,1969,0,2,2,0.091,5000000,5.0,2025-12-09
-Jacob Bruun Larsen,Burnley FC,Attack,Left Winger,1998-09-19,28,1023,0,1,1,0.088,5000000,5.0,2025-12-09
-Axel Tuanzebe,Burnley FC,Defender,Centre-Back,1997-11-14,14,1202,1,0,1,0.075,5000000,5.0,2025-12-09
-Lucas Pires,Burnley FC,Defender,Left-Back,2001-03-24,20,1406,0,0,0,0.0,5000000,5.0,2025-12-09
-Tyrone Mings,Aston Villa,Defender,Centre-Back,1993-03-13,17,1323,0,1,1,0.068,4000000,4.0,2025-12-09
-Lewis Dunk,Brighton & Hove Albion,Defender,Centre-Back,1991-11-21,33,2837,1,0,1,0.032,4000000,4.0,2025-12-09
-Raúl Jiménez,Fulham FC,Attack,Centre-Forward,1991-05-05,36,2199,9,3,12,0.491,4000000,4.0,2025-12-09
-Danny Welbeck,Brighton & Hove Albion,Attack,Centre-Forward,1990-11-26,37,2266,13,1,14,0.556,4000000,4.0,2025-12-09
-Michael Keane,Everton FC,Defender,Centre-Back,1993-01-11,33,2590,3,1,4,0.139,4000000,4.0,2025-12-09
-Pascal Groß,Brighton & Hove Albion,Midfield,Central Midfield,1991-06-15,19,1637,1,3,4,0.22,3500000,3.5,2025-12-19
-Kieran Trippier,Newcastle United,Defender,Right-Back,1990-09-19,21,1592,0,1,1,0.057,2500000,2.5,2025-12-09
-Kyle Walker,Burnley FC,Defender,Right-Back,1990-05-28,36,3097,0,2,2,0.058,2500000,2.5,2025-12-09
-Joël Veltman,Brighton & Hove Albion,Defender,Right-Back,1992-01-15,24,1050,1,0,1,0.086,2500000,2.5,2025-12-09
-Josh Laurent,Burnley FC,Midfield,Central Midfield,1995-05-06,33,1759,1,0,1,0.051,2000000,2.0,2025-12-09
-Jordan Henderson,Brentford FC,Midfield,Defensive Midfield,1990-06-17,32,1921,1,3,4,0.187,2000000,2.0,2025-12-09
-Idrissa Gueye,Everton FC,Midfield,Defensive Midfield,1989-09-26,25,2102,2,3,5,0.214,1000000,1.0,2025-12-09
-Adam Smith,AFC Bournemouth,Defender,Right-Back,1991-04-29,22,1080,0,2,2,0.167,500000,0.5,2025-12-09
+player,club,position,subPosition,dateOfBirth,appearances,minutes,goals,assists,goalsAssists,gaPer90,marketValueEur,marketValueMillions,valueDate,expectedGaPer90,residual,anomaly
+Erling Haaland,Manchester City,Attack,Centre-Forward,2000-07-21,35,2959,27,8,35,1.065,200000000,200.0,2025-12-09,0.549,0.516,over-performer
+Declan Rice,Arsenal FC,Midfield,Central Midfield,1999-01-14,36,3099,4,7,11,0.319,120000000,120.0,2025-12-09,0.333,-0.014,
+Bukayo Saka,Arsenal FC,Attack,Right Winger,2001-09-05,31,2226,7,7,14,0.566,120000000,120.0,2026-03-09,0.511,0.055,
+Florian Wirtz,Liverpool FC,Midfield,Attacking Midfield,2003-05-03,33,2390,5,4,9,0.339,110000000,110.0,2025-12-09,0.328,0.011,
+Cole Palmer,Chelsea FC,Midfield,Attacking Midfield,2002-05-06,26,1965,10,1,11,0.504,110000000,110.0,2026-03-09,0.328,0.176,
+Moisés Caicedo,Chelsea FC,Midfield,Defensive Midfield,2001-11-02,33,2802,3,1,4,0.128,110000000,110.0,2025-12-09,0.328,-0.2,
+Dominik Szoboszlai,Liverpool FC,Midfield,Attacking Midfield,2000-10-25,36,3233,6,7,13,0.362,100000000,100.0,2026-03-09,0.322,0.04,
+Hugo Ekitiké,Liverpool FC,Attack,Centre-Forward,2002-06-20,28,1811,11,4,15,0.745,90000000,90.0,2026-03-09,0.489,0.256,
+Enzo Fernández,Chelsea FC,Midfield,Central Midfield,2001-01-17,36,3121,10,4,14,0.404,90000000,90.0,2026-03-09,0.316,0.088,
+William Saliba,Arsenal FC,Defender,Centre-Back,2001-03-24,31,2615,1,0,1,0.034,90000000,90.0,2025-12-09,0.127,-0.093,
+Ryan Gravenberch,Liverpool FC,Midfield,Defensive Midfield,2002-05-16,36,2996,5,3,8,0.24,90000000,90.0,2025-12-09,0.316,-0.076,
+Alexis Mac Allister,Liverpool FC,Midfield,Central Midfield,1998-12-24,37,2663,2,4,6,0.203,80000000,80.0,2026-03-09,0.31,-0.107,
+Sandro Tonali,Newcastle United,Midfield,Defensive Midfield,2000-05-08,35,2545,0,2,2,0.071,80000000,80.0,2026-03-09,0.31,-0.239,
+Morgan Rogers,Aston Villa,Midfield,Attacking Midfield,2002-07-26,37,3285,10,7,17,0.466,80000000,80.0,2026-03-09,0.31,0.156,
+Bryan Mbeumo,Manchester United,Attack,Right Winger,1999-08-07,33,2625,11,3,14,0.48,80000000,80.0,2026-03-09,0.48,0.0,
+Martín Zubimendi,Arsenal FC,Midfield,Defensive Midfield,1999-02-02,38,3002,5,1,6,0.18,80000000,80.0,2026-03-09,0.31,-0.13,
+Phil Foden,Manchester City,Midfield,Attacking Midfield,2000-05-28,33,2085,7,5,12,0.518,80000000,80.0,2025-12-09,0.31,0.208,
+Antoine Semenyo,AFC Bournemouth,Attack,Right Winger,2000-01-07,37,3205,17,4,21,0.59,75000000,75.0,2026-03-09,0.475,0.115,
+Bruno Guimarães,Newcastle United,Midfield,Central Midfield,1997-11-16,29,2460,9,6,15,0.549,75000000,75.0,2025-12-09,0.306,0.243,
+João Pedro,Chelsea FC,Attack,Centre-Forward,2001-09-26,35,2674,15,8,23,0.774,75000000,75.0,2026-03-09,0.475,0.299,
+Gabriel,Arsenal FC,Defender,Centre-Back,1997-12-19,32,2751,3,4,7,0.229,75000000,75.0,2025-12-09,0.124,0.105,
+Jurriën Timber,Arsenal FC,Defender,Right-Back,2001-06-17,30,2457,3,6,9,0.33,70000000,70.0,2025-12-09,0.122,0.208,
+Matheus Cunha,Manchester United,Attack,Centre-Forward,1999-05-27,33,2503,10,4,14,0.503,70000000,70.0,2025-12-09,0.47,0.033,
+Josko Gvardiol,Manchester City,Defender,Centre-Back,2002-01-23,18,1374,2,2,4,0.262,70000000,70.0,2025-12-09,0.122,0.14,
+Cody Gakpo,Liverpool FC,Attack,Left Winger,1999-05-07,36,2749,7,5,12,0.393,65000000,65.0,2026-03-09,0.464,-0.071,
+Micky van de Ven,Tottenham Hotspur,Defender,Centre-Back,2001-04-19,35,3043,4,1,5,0.148,65000000,65.0,2025-12-09,0.121,0.027,
+Jérémy Doku,Manchester City,Attack,Left Winger,2002-05-27,30,1786,5,7,12,0.605,65000000,65.0,2025-12-09,0.464,0.141,
+Rayan Cherki,Manchester City,Midfield,Attacking Midfield,2003-08-17,33,1786,4,12,16,0.806,65000000,65.0,2026-03-09,0.298,0.508,over-performer
+Marc Guéhi,Crystal Palace,Defender,Centre-Back,2000-07-13,35,3150,3,4,7,0.2,65000000,65.0,2026-03-09,0.121,0.079,
+Martin Ødegaard,Arsenal FC,Midfield,Attacking Midfield,1998-12-17,24,1371,1,7,8,0.525,65000000,65.0,2026-03-09,0.298,0.227,
+Viktor Gyökeres,Arsenal FC,Attack,Centre-Forward,1998-06-04,36,2231,14,1,15,0.605,65000000,65.0,2026-03-09,0.464,0.141,
+Benjamin Sesko,Manchester United,Attack,Centre-Forward,2003-05-31,30,1637,11,1,12,0.66,65000000,65.0,2026-03-09,0.464,0.196,
+Rodri,Manchester City,Midfield,Defensive Midfield,1996-06-22,21,1514,1,0,1,0.059,65000000,65.0,2026-03-09,0.298,-0.239,
+Nick Woltemade,Newcastle United,Attack,Centre-Forward,2002-02-14,33,1914,8,3,11,0.517,65000000,65.0,2026-03-09,0.464,0.053,
+Anthony Gordon,Newcastle United,Attack,Left Winger,2001-02-24,26,1814,6,2,8,0.397,60000000,60.0,2025-12-09,0.458,-0.061,
+Rúben Dias,Manchester City,Defender,Centre-Back,1997-05-14,26,2140,2,0,2,0.084,60000000,60.0,2025-12-09,0.12,-0.036,
+Tijjani Reijnders,Manchester City,Midfield,Central Midfield,1998-07-29,28,1636,5,2,7,0.385,60000000,60.0,2026-03-09,0.294,0.091,
+Morgan Gibbs-White,Nottingham Forest,Midfield,Attacking Midfield,2000-01-27,37,3113,15,4,19,0.549,60000000,60.0,2026-03-09,0.294,0.255,
+Elliot Anderson,Nottingham Forest,Midfield,Central Midfield,2002-11-06,38,3335,4,4,8,0.216,60000000,60.0,2025-12-09,0.294,-0.078,
+Reece James,Chelsea FC,Defender,Right-Back,1999-12-08,29,1960,2,5,7,0.321,60000000,60.0,2026-03-09,0.12,0.201,
+Eberechi Eze,Arsenal FC,Midfield,Attacking Midfield,1998-06-29,33,1900,7,2,9,0.426,60000000,60.0,2026-03-09,0.294,0.132,
+Pedro Neto,Chelsea FC,Attack,Right Winger,2000-03-09,34,2643,5,6,11,0.375,60000000,60.0,2025-12-09,0.458,-0.083,
+Adam Wharton,Crystal Palace,Midfield,Defensive Midfield,2004-02-06,34,2563,1,5,6,0.211,60000000,60.0,2025-12-09,0.294,-0.083,
+Carlos Baleba,Brighton & Hove Albion,Midfield,Defensive Midfield,2004-01-03,31,1662,0,0,0,0.0,55000000,55.0,2026-03-09,0.289,-0.289,under-performer
+Mohammed Kudus,Tottenham Hotspur,Attack,Right Winger,2000-08-02,19,1546,2,6,8,0.466,55000000,55.0,2025-12-09,0.452,0.014,
+Ibrahima Konaté,Liverpool FC,Defender,Centre-Back,1999-05-25,36,3100,1,0,1,0.029,50000000,50.0,2025-12-09,0.116,-0.087,
+Cristian Romero,Tottenham Hotspur,Defender,Centre-Back,1998-04-27,23,1873,4,1,5,0.24,50000000,50.0,2026-03-09,0.116,0.124,
+Nico O'Reilly,Manchester City,Defender,Left-Back,2005-03-21,34,2649,5,3,8,0.272,50000000,50.0,2026-03-09,0.116,0.156,
+Murillo,Nottingham Forest,Defender,Centre-Back,2002-07-04,25,2133,1,0,1,0.042,50000000,50.0,2026-03-09,0.116,-0.074,
+Igor Thiago,Brentford FC,Attack,Centre-Forward,2001-06-26,38,3287,22,1,23,0.63,50000000,50.0,2026-03-09,0.444,0.186,
+Marc Cucurella,Chelsea FC,Defender,Left-Back,1998-07-22,34,2710,1,4,5,0.166,50000000,50.0,2025-12-09,0.116,0.05,
+Riccardo Calafiori,Arsenal FC,Defender,Left-Back,2002-05-19,26,1708,1,2,3,0.158,50000000,50.0,2025-12-09,0.116,0.042,
+Noni Madueke,Arsenal FC,Attack,Right Winger,2002-03-10,26,1217,3,1,4,0.296,50000000,50.0,2025-12-09,0.444,-0.148,
+Amad Diallo,Manchester United,Attack,Right Winger,2002-07-11,32,2346,2,4,6,0.23,50000000,50.0,2025-12-09,0.444,-0.214,
+Leny Yoro,Manchester United,Defender,Centre-Back,2005-11-13,32,1739,0,2,2,0.104,50000000,50.0,2026-03-09,0.116,-0.012,
+Iliman Ndiaye,Everton FC,Attack,Right Winger,2000-03-06,32,2789,6,3,9,0.29,50000000,50.0,2026-03-09,0.444,-0.154,
+Kobbie Mainoo,Manchester United,Midfield,Central Midfield,2005-04-19,28,1654,1,2,3,0.163,50000000,50.0,2026-03-09,0.283,-0.12,
+Xavi Simons,Tottenham Hotspur,Midfield,Attacking Midfield,2003-04-21,28,1757,2,5,7,0.359,50000000,50.0,2026-03-09,0.283,0.076,
+Piero Hincapié,Arsenal FC,Defender,Centre-Back,2002-01-09,25,1792,1,2,3,0.151,50000000,50.0,2025-12-09,0.116,0.035,
+Amadou Onana,Aston Villa,Midfield,Defensive Midfield,2001-08-16,25,1764,2,0,2,0.102,45000000,45.0,2026-03-09,0.277,-0.175,
+Jørgen Strand Larsen,Wolverhampton Wanderers,Attack,Centre-Forward,2000-02-06,36,2315,4,1,5,0.194,45000000,45.0,2026-03-09,0.437,-0.243,
+Nico González,Manchester City,Midfield,Defensive Midfield,2002-01-03,25,1567,1,0,1,0.057,45000000,45.0,2025-12-09,0.277,-0.22,
+Matheus Nunes,Manchester City,Defender,Right-Back,1998-08-27,34,2865,1,7,8,0.251,45000000,45.0,2026-03-09,0.114,0.137,
+Andrey Santos,Chelsea FC,Midfield,Central Midfield,2004-05-03,27,1255,1,0,1,0.072,45000000,45.0,2026-03-09,0.277,-0.205,
+Gabriel Martinelli,Arsenal FC,Attack,Left Winger,2001-06-18,30,1073,1,4,5,0.419,45000000,45.0,2025-12-09,0.437,-0.018,
+Malick Thiaw,Newcastle United,Defender,Centre-Back,2001-08-08,35,2964,4,0,4,0.121,45000000,45.0,2026-03-09,0.114,0.007,
+Milos Kerkez,Liverpool FC,Defender,Left-Back,2003-11-07,34,2261,2,1,3,0.119,40000000,40.0,2025-12-09,0.112,0.007,
+Alex Scott,AFC Bournemouth,Midfield,Central Midfield,2003-08-21,37,2860,3,1,4,0.126,40000000,40.0,2026-03-09,0.271,-0.145,
+Junior Kroupi,AFC Bournemouth,Attack,Centre-Forward,2006-06-23,33,1683,13,0,13,0.695,40000000,40.0,2026-03-09,0.428,0.267,
+Boubacar Kamara,Aston Villa,Midfield,Defensive Midfield,1999-11-23,18,1418,1,3,4,0.254,40000000,40.0,2025-12-09,0.271,-0.017,
+Ezri Konsa,Aston Villa,Defender,Centre-Back,1997-10-23,34,3036,0,0,0,0.0,40000000,40.0,2026-03-09,0.112,-0.112,
+Tino Livramento,Newcastle United,Defender,Right-Back,2002-11-12,17,1328,0,1,1,0.068,40000000,40.0,2025-12-09,0.112,-0.044,
+Anthony Elanga,Newcastle United,Attack,Right Winger,2002-04-27,32,1313,0,1,1,0.069,40000000,40.0,2026-03-09,0.428,-0.359,under-performer
+Yankuba Minteh,Brighton & Hove Albion,Attack,Right Winger,2004-07-22,34,2401,3,4,7,0.262,40000000,40.0,2025-12-09,0.428,-0.166,
+Pedro Porro,Tottenham Hotspur,Defender,Right-Back,1999-09-13,34,2798,1,2,3,0.096,40000000,40.0,2025-12-09,0.112,-0.016,
+Lucas Bergvall,Tottenham Hotspur,Midfield,Central Midfield,2006-02-02,23,967,1,3,4,0.372,40000000,40.0,2025-12-09,0.271,0.101,
+Rayan Aït-Nouri,Manchester City,Defender,Left-Back,2001-06-06,17,976,0,2,2,0.184,40000000,40.0,2025-12-09,0.112,0.072,
+Trevoh Chalobah,Chelsea FC,Defender,Centre-Back,1999-07-05,34,2782,3,0,3,0.097,40000000,40.0,2026-03-09,0.112,-0.015,
+Maxence Lacroix,Crystal Palace,Defender,Centre-Back,2000-04-06,35,3087,1,2,3,0.087,40000000,40.0,2026-03-09,0.112,-0.025,
+Bruno Fernandes,Manchester United,Midfield,Attacking Midfield,1994-09-08,35,3068,9,21,30,0.88,40000000,40.0,2025-12-09,0.271,0.609,over-performer
+Matthijs de Ligt,Manchester United,Defender,Centre-Back,1999-08-12,13,1170,1,0,1,0.077,40000000,40.0,2025-12-09,0.112,-0.035,
+Alejandro Garnacho,Chelsea FC,Attack,Left Winger,2004-07-01,24,1268,1,4,5,0.355,40000000,40.0,2026-03-09,0.428,-0.073,
+Lisandro Martínez,Manchester United,Defender,Centre-Back,1998-01-18,18,1231,0,0,0,0.0,40000000,40.0,2026-03-09,0.112,-0.112,
+Rayan,AFC Bournemouth,Attack,Right Winger,2006-08-03,15,1120,5,2,7,0.562,40000000,40.0,2026-03-09,0.428,0.134,
+Curtis Jones,Liverpool FC,Midfield,Central Midfield,2001-01-30,34,1930,1,2,3,0.14,35000000,35.0,2026-03-09,0.263,-0.123,
+Jeremie Frimpong,Liverpool FC,Defender,Right-Back,2000-12-10,21,1040,0,2,2,0.173,35000000,35.0,2026-03-09,0.11,0.063,
+Evanilson,AFC Bournemouth,Attack,Centre-Forward,1999-10-06,36,2762,6,3,9,0.293,35000000,35.0,2026-03-09,0.418,-0.125,
+Youri Tielemans,Aston Villa,Midfield,Central Midfield,1997-05-07,25,1863,0,4,4,0.193,35000000,35.0,2025-12-09,0.263,-0.07,
+Jan Paul van Hecke,Brighton & Hove Albion,Defender,Centre-Back,2000-06-08,36,3211,3,3,6,0.168,35000000,35.0,2025-12-09,0.11,0.058,
+Jarrod Bowen,West Ham United,Attack,Right Winger,1996-12-20,38,3409,9,11,20,0.528,35000000,35.0,2025-12-09,0.418,0.11,
+Dominic Solanke,Tottenham Hotspur,Attack,Centre-Forward,1997-09-14,15,1001,3,0,3,0.27,35000000,35.0,2025-12-09,0.418,-0.148,
+Brennan Johnson,Crystal Palace,Attack,Right Winger,2001-05-23,34,1723,2,1,3,0.157,35000000,35.0,2025-12-09,0.418,-0.261,
+Archie Gray,Tottenham Hotspur,Midfield,Defensive Midfield,2006-03-12,24,1480,2,2,4,0.243,35000000,35.0,2025-12-09,0.263,-0.02,
+João Gomes,Wolverhampton Wanderers,Midfield,Central Midfield,2001-02-12,35,2835,1,1,2,0.063,35000000,35.0,2026-03-09,0.263,-0.2,
+Abdukodir Khusanov,Manchester City,Defender,Centre-Back,2004-02-29,21,1429,0,0,0,0.0,35000000,35.0,2025-12-09,0.11,-0.11,
+Dan Ndoye,Nottingham Forest,Attack,Right Winger,2000-10-25,24,1176,1,1,2,0.153,35000000,35.0,2026-03-09,0.418,-0.265,
+Kevin Schade,Brentford FC,Attack,Left Winger,2001-11-27,35,2758,8,4,12,0.392,35000000,35.0,2025-12-09,0.418,-0.026,
+Michael Kayode,Brentford FC,Defender,Right-Back,2004-07-10,37,3264,1,1,2,0.055,35000000,35.0,2026-03-09,0.11,-0.055,
+Ismaïla Sarr,Crystal Palace,Attack,Right Winger,1998-02-25,28,2177,9,1,10,0.413,35000000,35.0,2025-12-09,0.418,-0.005,
+Jean-Philippe Mateta,Crystal Palace,Attack,Centre-Forward,1997-06-28,32,2223,12,0,12,0.486,35000000,35.0,2026-03-09,0.418,0.068,
+Malo Gusto,Chelsea FC,Defender,Right-Back,2003-05-19,34,2268,2,3,5,0.198,35000000,35.0,2025-12-09,0.11,0.088,
+Patrick Dorgu,Manchester United,Attack,Left Winger,2004-10-26,26,1445,4,4,8,0.498,35000000,35.0,2026-03-09,0.418,0.08,
+James Garner,Everton FC,Midfield,Defensive Midfield,2001-03-13,38,3414,2,7,9,0.237,35000000,35.0,2026-03-09,0.263,-0.026,
+Jorrel Hato,Chelsea FC,Defender,Left-Back,2006-03-07,22,1143,0,0,0,0.0,35000000,35.0,2025-12-09,0.11,-0.11,
+Cristhian Mosquera,Arsenal FC,Defender,Centre-Back,2004-06-27,20,989,0,0,0,0.0,35000000,35.0,2025-12-09,0.11,-0.11,
+Dango Ouattara,Brentford FC,Attack,Right Winger,2002-02-11,32,2282,7,8,15,0.592,35000000,35.0,2025-12-09,0.418,0.174,
+Jacob Ramsey,Newcastle United,Midfield,Central Midfield,2001-05-28,28,1445,2,3,5,0.311,35000000,35.0,2025-12-09,0.263,0.048,
+Lewis Hall,Newcastle United,Defender,Left-Back,2004-09-08,30,2180,1,1,2,0.083,35000000,35.0,2026-03-09,0.11,-0.027,
+Sven Botman,Newcastle United,Defender,Centre-Back,2000-01-12,25,1839,1,1,2,0.098,35000000,35.0,2025-12-09,0.11,-0.012,
+Destiny Udogie,Tottenham Hotspur,Defender,Left-Back,2002-11-28,20,1342,0,1,1,0.067,35000000,35.0,2026-03-09,0.11,-0.043,
+Yéremy Pino,Crystal Palace,Attack,Right Winger,2002-10-20,34,2092,2,2,4,0.172,35000000,35.0,2025-12-09,0.418,-0.246,
+Mateus Fernandes,West Ham United,Midfield,Central Midfield,2004-07-10,36,3026,3,4,7,0.208,35000000,35.0,2026-03-09,0.263,-0.055,
+Conor Gallagher,Tottenham Hotspur,Midfield,Central Midfield,2000-02-06,16,1191,1,1,2,0.151,35000000,35.0,2025-12-12,0.263,-0.112,
+Harvey Barnes,Newcastle United,Attack,Left Winger,1997-12-09,37,1961,7,1,8,0.367,32000000,32.0,2025-12-09,0.411,-0.044,
+Lucas Paquetá,West Ham United,Midfield,Attacking Midfield,1997-08-27,18,1522,4,1,5,0.296,32000000,32.0,2026-05-26,0.258,0.038,
+Habib Diarra,Sunderland AFC,Midfield,Central Midfield,2004-01-03,20,1409,2,3,5,0.319,32000000,32.0,2025-12-09,0.258,0.061,
+Pape Matar Sarr,Tottenham Hotspur,Midfield,Central Midfield,2002-09-14,26,1389,2,4,6,0.389,32000000,32.0,2026-03-09,0.258,0.131,
+Sepp van den Berg,Brentford FC,Defender,Centre-Back,2001-12-20,32,2761,0,2,2,0.065,32000000,32.0,2026-03-09,0.108,-0.043,
+Liam Delap,Chelsea FC,Attack,Centre-Forward,2003-02-08,28,1101,1,1,2,0.163,32000000,32.0,2026-03-09,0.411,-0.248,
+Kiernan Dewsbury-Hall,Everton FC,Midfield,Central Midfield,1998-09-06,31,2638,8,6,14,0.478,32000000,32.0,2026-03-09,0.258,0.22,
+Mohamed Salah,Liverpool FC,Attack,Right Winger,1992-06-15,27,2150,7,7,14,0.586,30000000,30.0,2025-12-09,0.406,0.18,
+Bafodé Diakité,AFC Bournemouth,Defender,Centre-Back,2001-01-06,18,1275,0,0,0,0.0,30000000,30.0,2026-03-09,0.107,-0.107,
+Ollie Watkins,Aston Villa,Attack,Centre-Forward,1995-12-30,37,2854,16,3,19,0.599,30000000,30.0,2025-12-09,0.406,0.193,
+Joelinton,Newcastle United,Midfield,Central Midfield,1996-08-14,27,1956,2,1,3,0.138,30000000,30.0,2025-12-09,0.255,-0.117,
+Ferdi Kadıoğlu,Brighton & Hove Albion,Defender,Left-Back,1999-10-07,37,3134,1,0,1,0.029,30000000,30.0,2026-03-09,0.107,-0.078,
+Georginio Rutter,Brighton & Hove Albion,Attack,Centre-Forward,2002-04-20,32,1791,3,4,7,0.352,30000000,30.0,2026-03-09,0.406,-0.054,
+Yasin Ayari,Brighton & Hove Albion,Midfield,Central Midfield,2003-10-06,29,1925,3,3,6,0.281,30000000,30.0,2025-12-09,0.255,0.026,
+Noah Sadiki,Sunderland AFC,Midfield,Central Midfield,2004-12-17,33,2896,0,1,1,0.031,30000000,30.0,2026-03-09,0.255,-0.224,
+Djed Spence,Tottenham Hotspur,Defender,Left-Back,2000-08-09,30,2056,0,0,0,0.0,30000000,30.0,2026-03-09,0.107,-0.107,
+Oscar Bobb,Fulham FC,Attack,Right Winger,2003-07-12,23,1037,0,1,1,0.087,30000000,30.0,2026-03-09,0.406,-0.319,under-performer
+Callum Hudson-Odoi,Nottingham Forest,Attack,Left Winger,2000-11-07,30,1848,3,4,7,0.341,30000000,30.0,2025-12-09,0.406,-0.065,
+Nikola Milenković,Nottingham Forest,Defender,Centre-Back,1997-10-12,38,3375,0,0,0,0.0,30000000,30.0,2025-12-09,0.107,-0.107,
+Nathan Collins,Brentford FC,Defender,Centre-Back,2001-04-30,35,2972,1,2,3,0.091,30000000,30.0,2026-03-09,0.107,-0.016,
+Yegor Yarmolyuk,Brentford FC,Midfield,Central Midfield,2004-03-01,37,2667,1,2,3,0.101,30000000,30.0,2026-03-09,0.255,-0.154,
+Mikel Merino,Arsenal FC,Midfield,Central Midfield,1996-06-22,22,1027,4,3,7,0.613,30000000,30.0,2025-12-09,0.255,0.358,over-performer
+Mason Mount,Manchester United,Midfield,Attacking Midfield,1999-01-10,23,1017,3,0,3,0.265,30000000,30.0,2026-03-09,0.255,0.01,
+Diogo Dalot,Manchester United,Defender,Right-Back,1999-03-18,34,2616,1,3,4,0.138,30000000,30.0,2026-03-09,0.107,0.031,
+Thierno Barry,Everton FC,Attack,Centre-Forward,2002-10-21,38,1915,8,0,8,0.376,30000000,30.0,2025-12-09,0.406,-0.03,
+Justin Kluivert,AFC Bournemouth,Midfield,Attacking Midfield,1999-05-05,20,953,2,0,2,0.189,30000000,30.0,2026-03-09,0.255,-0.066,
+Ian Maatsen,Aston Villa,Defender,Left-Back,2002-03-10,30,1599,0,2,2,0.113,30000000,30.0,2026-03-09,0.107,0.006,
+Mikkel Damsgaard,Brentford FC,Midfield,Attacking Midfield,2000-07-03,33,2058,4,4,8,0.35,30000000,30.0,2025-12-09,0.255,0.095,
+Omari Hutchinson,Nottingham Forest,Midfield,Attacking Midfield,2003-10-30,31,1684,1,7,8,0.428,30000000,30.0,2025-12-09,0.255,0.173,
+Conor Bradley,Liverpool FC,Defender,Right-Back,2003-07-09,15,933,0,2,2,0.193,30000000,30.0,2025-12-09,0.107,0.086,
+Crysencio Summerville,West Ham United,Attack,Left Winger,2001-10-30,31,2484,5,4,9,0.326,30000000,30.0,2026-03-09,0.406,-0.08,
+Kevin,Fulham FC,Attack,Left Winger,2003-01-04,26,1038,1,2,3,0.26,30000000,30.0,2025-12-09,0.406,-0.146,
+Calvin Bassey,Fulham FC,Defender,Centre-Back,1999-12-31,30,2532,1,1,2,0.071,28000000,28.0,2025-12-09,0.106,-0.035,
+El Hadji Malick Diouf,West Ham United,Defender,Left-Back,2004-12-28,32,2711,0,5,5,0.166,28000000,28.0,2025-12-09,0.106,0.06,
+Richarlison,Tottenham Hotspur,Attack,Centre-Forward,1997-05-10,32,1960,11,4,15,0.689,28000000,28.0,2025-12-09,0.401,0.288,
+Wesley Fofana,Chelsea FC,Defender,Centre-Back,2000-12-17,25,1726,0,1,1,0.052,28000000,28.0,2025-12-09,0.106,-0.054,
+Evann Guessand,Aston Villa,Attack,Right Winger,2001-07-01,21,916,1,1,2,0.197,28000000,28.0,2025-12-09,0.401,-0.204,
+Taty Castellanos,West Ham United,Attack,Centre-Forward,1998-10-03,18,1396,6,0,6,0.387,28000000,28.0,2026-03-09,0.401,-0.014,
+Bernardo Silva,Manchester City,Midfield,Attacking Midfield,1994-08-10,38,2888,2,4,6,0.187,27000000,27.0,2025-12-09,0.249,-0.062,
+Daniel Muñoz,Crystal Palace,Defender,Right-Back,1996-05-26,29,2404,4,3,7,0.262,27000000,27.0,2025-12-09,0.105,0.157,
+Tyler Adams,AFC Bournemouth,Midfield,Defensive Midfield,1999-02-14,25,1779,2,2,4,0.202,25000000,25.0,2025-12-09,0.244,-0.042,
+Adrien Truffert,AFC Bournemouth,Defender,Left-Back,2001-11-20,38,3380,1,5,6,0.16,25000000,25.0,2026-03-09,0.104,0.056,
+Lewis Miley,Newcastle United,Midfield,Central Midfield,2006-05-01,23,1494,1,4,5,0.301,25000000,25.0,2026-03-09,0.244,0.057,
+Alex Iwobi,Fulham FC,Attack,Left Winger,1996-05-03,29,2436,4,3,7,0.259,25000000,25.0,2025-12-09,0.392,-0.133,
+Joachim Andersen,Fulham FC,Defender,Centre-Back,1996-05-31,33,2877,0,1,1,0.031,25000000,25.0,2025-12-09,0.104,-0.073,
+Harry Wilson,Fulham FC,Attack,Right Winger,1997-03-22,36,2694,10,7,17,0.568,25000000,25.0,2026-03-09,0.392,0.176,
+Sander Berge,Fulham FC,Midfield,Defensive Midfield,1998-02-14,35,2911,0,1,1,0.031,25000000,25.0,2025-12-09,0.244,-0.213,
+Mats Wieffer,Brighton & Hove Albion,Defender,Right-Back,1999-11-16,26,1908,2,3,5,0.236,25000000,25.0,2025-12-09,0.104,0.132,
+Kaoru Mitoma,Brighton & Hove Albion,Attack,Left Winger,1997-05-20,25,1722,3,1,4,0.209,25000000,25.0,2026-03-09,0.392,-0.183,
+Rodrigo Muniz,Fulham FC,Attack,Centre-Forward,2001-05-04,21,997,1,1,2,0.181,25000000,25.0,2025-12-09,0.392,-0.211,
+Diego Gómez,Brighton & Hove Albion,Midfield,Central Midfield,2003-03-27,32,2139,5,1,6,0.252,25000000,25.0,2025-12-09,0.244,0.008,
+Enzo Le Fée,Sunderland AFC,Midfield,Central Midfield,2000-02-03,36,2936,5,6,11,0.337,25000000,25.0,2026-03-09,0.244,0.093,
+Chemsdine Talbi,Sunderland AFC,Attack,Right Winger,2005-05-09,28,1564,4,2,6,0.345,25000000,25.0,2026-03-09,0.392,-0.047,
+Lesley Ugochukwu,Burnley FC,Midfield,Defensive Midfield,2004-03-26,35,2351,3,2,5,0.191,25000000,25.0,2025-12-09,0.244,-0.053,
+Mathys Tel,Tottenham Hotspur,Attack,Centre-Forward,2005-04-27,31,1342,4,1,5,0.335,25000000,25.0,2026-03-09,0.392,-0.057,
+Maxime Estève,Burnley FC,Defender,Centre-Back,2002-05-26,34,2938,0,0,0,0.0,25000000,25.0,2025-12-09,0.104,-0.104,
+André,Wolverhampton Wanderers,Midfield,Defensive Midfield,2001-07-16,35,2766,1,0,1,0.033,25000000,25.0,2026-03-09,0.244,-0.211,
+Neco Williams,Nottingham Forest,Defender,Left-Back,2001-04-13,37,3206,2,3,5,0.14,25000000,25.0,2025-12-09,0.104,0.036,
+Keane Lewis-Potter,Brentford FC,Midfield,Left Midfield,2001-02-22,36,1970,3,3,6,0.274,25000000,25.0,2026-03-09,0.244,0.03,
+Chris Richards,Crystal Palace,Defender,Centre-Back,2000-03-28,33,2826,1,0,1,0.032,25000000,25.0,2025-12-09,0.104,-0.072,
+Tyrick Mitchell,Crystal Palace,Defender,Left-Back,1999-09-01,38,3255,1,2,3,0.083,25000000,25.0,2025-12-09,0.104,-0.021,
+Jack Grealish,Everton FC,Attack,Left Winger,1995-09-10,20,1632,2,6,8,0.441,25000000,25.0,2025-12-09,0.392,0.049,
+Anton Stach,Leeds United,Midfield,Defensive Midfield,1998-11-15,29,2378,5,3,8,0.303,25000000,25.0,2026-03-09,0.244,0.059,
+Ethan Ampadu,Leeds United,Midfield,Defensive Midfield,2000-09-14,35,3123,1,1,2,0.058,25000000,25.0,2026-03-09,0.244,-0.186,
+Antonee Robinson,Fulham FC,Defender,Left-Back,1997-08-08,22,1492,1,0,1,0.06,25000000,25.0,2026-03-09,0.104,-0.044,
+Vitaliy Mykolenko,Everton FC,Defender,Left-Back,1999-05-29,33,2961,0,1,1,0.03,25000000,25.0,2025-12-09,0.104,-0.074,
+Brian Brobbey,Sunderland AFC,Attack,Centre-Forward,2002-02-01,31,1934,7,1,8,0.372,25000000,25.0,2026-03-09,0.392,-0.02,
+Marcus Tavernier,AFC Bournemouth,Midfield,Attacking Midfield,1999-03-22,34,2743,7,4,11,0.361,23000000,23.0,2026-03-09,0.24,0.121,
+Jean-Clair Todibo,West Ham United,Defender,Centre-Back,1999-12-30,23,1819,0,1,1,0.049,23000000,23.0,2025-12-09,0.102,-0.053,
+Marcos Senesi,AFC Bournemouth,Defender,Centre-Back,1997-05-10,37,3290,0,5,5,0.137,22000000,22.0,2025-12-09,0.102,0.035,
+Matty Cash,Aston Villa,Defender,Right-Back,1997-08-07,35,3022,3,3,6,0.179,22000000,22.0,2025-12-09,0.102,0.077,
+Emile Smith Rowe,Fulham FC,Midfield,Attacking Midfield,2000-07-28,37,1928,3,0,3,0.14,22000000,22.0,2025-12-09,0.237,-0.097,
+Maxim De Cuyper,Brighton & Hove Albion,Defender,Left-Back,2000-12-22,30,1414,2,3,5,0.318,22000000,22.0,2025-12-09,0.102,0.216,
+Aaron Wan-Bissaka,West Ham United,Defender,Right-Back,1997-11-26,25,2084,0,3,3,0.13,22000000,22.0,2025-12-09,0.102,0.028,
+Trai Hume,Sunderland AFC,Defender,Right-Back,2002-03-18,38,3039,2,1,3,0.089,22000000,22.0,2026-03-09,0.102,-0.013,
+Rodrigo Bentancur,Tottenham Hotspur,Midfield,Defensive Midfield,1997-06-25,26,1892,1,1,2,0.095,22000000,22.0,2026-03-09,0.237,-0.142,
+Ibrahim Sangaré,Nottingham Forest,Midfield,Defensive Midfield,1997-12-02,28,2080,2,2,4,0.173,22000000,22.0,2025-12-09,0.237,-0.064,
+Igor Jesus,Nottingham Forest,Attack,Centre-Forward,2001-02-25,37,2315,6,4,10,0.389,22000000,22.0,2026-03-09,0.383,0.006,
+Pascal Struijk,Leeds United,Defender,Centre-Back,1999-08-11,34,2937,0,1,1,0.031,22000000,22.0,2026-03-09,0.102,-0.071,
+Pau Torres,Aston Villa,Defender,Centre-Back,1997-01-16,21,1676,0,0,0,0.0,22000000,22.0,2026-03-09,0.102,-0.102,
+Jack Hinshelwood,Brighton & Hove Albion,Midfield,Defensive Midfield,2005-04-11,27,1751,4,4,8,0.411,22000000,22.0,2025-12-09,0.237,0.174,
+Dominic Calvert-Lewin,Leeds United,Attack,Centre-Forward,1997-03-16,35,2730,14,1,15,0.495,22000000,22.0,2026-03-09,0.383,0.112,
+Álex Jiménez,AFC Bournemouth,Defender,Right-Back,2005-05-08,31,2327,1,0,1,0.039,22000000,22.0,2026-03-09,0.102,-0.063,
+Ladislav Krejci,Wolverhampton Wanderers,Defender,Centre-Back,1999-04-20,28,2361,2,1,3,0.114,22000000,22.0,2025-12-09,0.102,0.012,
+Tolu Arokodare,Wolverhampton Wanderers,Attack,Centre-Forward,2000-11-23,33,1408,3,1,4,0.256,22000000,22.0,2025-12-09,0.383,-0.127,
+Randal Kolo Muani,Tottenham Hotspur,Attack,Centre-Forward,1998-12-05,30,1669,1,1,2,0.108,22000000,22.0,2026-03-09,0.383,-0.275,under-performer
+Josh King,Fulham FC,Midfield,Attacking Midfield,2007-01-03,32,1304,1,2,3,0.207,20000000,20.0,2025-12-09,0.232,-0.025,
+Dan Ballard,Sunderland AFC,Defender,Centre-Back,1999-09-22,29,2148,2,2,4,0.168,20000000,20.0,2026-03-09,0.1,0.068,
+Wilson Odobert,Tottenham Hotspur,Attack,Left Winger,2004-11-28,24,981,0,2,2,0.183,20000000,20.0,2026-03-09,0.375,-0.192,
+Toti,Wolverhampton Wanderers,Defender,Centre-Back,1999-01-16,19,1427,0,0,0,0.0,20000000,20.0,2026-03-09,0.1,-0.1,
+Ola Aina,Nottingham Forest,Defender,Right-Back,1996-10-08,18,1590,0,0,0,0.0,20000000,20.0,2025-12-09,0.1,-0.1,
+Gabriel Gudmundsson,Leeds United,Defender,Left-Back,1999-04-29,32,2639,0,0,0,0.0,20000000,20.0,2026-03-09,0.1,-0.1,
+Beto,Everton FC,Attack,Centre-Forward,1998-01-31,37,1565,9,1,10,0.575,20000000,20.0,2025-12-09,0.375,0.2,
+Kevin Danso,Tottenham Hotspur,Defender,Centre-Back,1998-09-19,24,1491,0,0,0,0.0,20000000,20.0,2026-03-09,0.1,-0.1,
+Amine Adli,AFC Bournemouth,Attack,Left Winger,2000-05-10,31,1082,3,2,5,0.416,20000000,20.0,2025-12-09,0.375,0.041,
+Leandro Trossard,Arsenal FC,Attack,Left Winger,1994-12-04,31,2008,6,6,12,0.538,20000000,20.0,2025-12-09,0.375,0.163,
+Ayden Heaven,Manchester United,Defender,Centre-Back,2006-09-22,17,923,0,1,1,0.098,20000000,20.0,2026-03-09,0.1,-0.002,
+Ryan Sessegnon,Fulham FC,Defender,Left-Back,2000-05-18,27,1822,3,3,6,0.296,20000000,20.0,2025-12-09,0.1,0.196,
+Dwight McNeil,Everton FC,Attack,Left Winger,1999-11-22,22,1169,0,1,1,0.077,20000000,20.0,2025-12-09,0.375,-0.298,under-performer
+Noussair Mazraoui,Manchester United,Defender,Right-Back,1997-11-14,20,984,0,0,0,0.0,20000000,20.0,2026-03-09,0.1,-0.1,
+Lutsharel Geertruida,Sunderland AFC,Defender,Right-Back,2000-07-18,28,1685,0,0,0,0.0,20000000,20.0,2025-12-09,0.1,-0.1,
+Florentino,Burnley FC,Midfield,Defensive Midfield,1999-08-19,31,2114,0,2,2,0.085,20000000,20.0,2026-03-09,0.232,-0.147,
+Douglas Luiz,Aston Villa,Midfield,Central Midfield,1998-05-09,21,922,1,0,1,0.098,20000000,20.0,2026-03-09,0.232,-0.134,
+Jaydee Canvot,Crystal Palace,Defender,Centre-Back,2006-07-29,20,1334,0,0,0,0.0,20000000,20.0,2025-12-09,0.1,-0.1,
+Mateus Mané,Wolverhampton Wanderers,Midfield,Attacking Midfield,2007-09-16,27,1790,3,2,5,0.251,20000000,20.0,2026-03-09,0.232,0.019,
+Virgil van Dijk,Liverpool FC,Defender,Centre-Back,1991-07-08,38,3420,6,0,6,0.158,18000000,18.0,2025-12-09,0.098,0.06,
+Wilson Isidor,Sunderland AFC,Attack,Centre-Forward,2000-08-27,32,1159,6,0,6,0.466,18000000,18.0,2025-12-09,0.367,0.099,
+João Palhinha,Tottenham Hotspur,Midfield,Defensive Midfield,1995-07-09,33,2198,5,2,7,0.287,18000000,18.0,2026-03-09,0.226,0.061,
+Quilindschy Hartman,Burnley FC,Defender,Left-Back,2001-11-14,21,1830,0,5,5,0.246,18000000,18.0,2025-12-09,0.098,0.148,
+Jaidon Anthony,Burnley FC,Attack,Left Winger,1999-12-01,37,2735,8,4,12,0.395,18000000,18.0,2026-03-09,0.367,0.028,
+Brenden Aaronson,Leeds United,Midfield,Attacking Midfield,2000-10-22,37,2470,4,5,9,0.328,18000000,18.0,2026-03-09,0.226,0.102,
+Jake O'Brien,Everton FC,Defender,Right-Back,2001-05-15,37,3124,1,1,2,0.058,18000000,18.0,2026-03-09,0.098,-0.04,
+Noah Okafor,Leeds United,Attack,Left Winger,2000-05-24,28,1569,8,1,9,0.516,18000000,18.0,2025-12-09,0.367,0.149,
+Emiliano Buendía,Aston Villa,Attack,Left Winger,1996-12-25,36,1760,6,2,8,0.409,18000000,18.0,2025-12-09,0.367,0.042,
+Kristoffer Ajer,Brentford FC,Defender,Centre-Back,1998-04-17,27,1809,0,1,1,0.05,18000000,18.0,2026-03-09,0.098,-0.048,
+Nordi Mukiele,Sunderland AFC,Defender,Right-Back,1997-11-01,32,2787,3,4,7,0.226,18000000,18.0,2026-03-09,0.098,0.128,
+Nicolò Savona,Nottingham Forest,Defender,Right-Back,2003-03-19,14,1026,2,0,2,0.175,18000000,18.0,2026-03-09,0.098,0.077,
+Vitaly Janelt,Brentford FC,Midfield,Defensive Midfield,1998-05-10,25,1437,1,4,5,0.313,18000000,18.0,2025-12-09,0.226,0.087,
+Jaka Bijol,Leeds United,Defender,Centre-Back,1999-02-05,25,1893,1,2,3,0.143,18000000,18.0,2025-12-09,0.098,0.045,
+Soungoutou Magassa,West Ham United,Midfield,Defensive Midfield,2003-10-08,22,979,1,0,1,0.092,17000000,17.0,2025-12-09,0.223,-0.131,
+Maximilian Kilman,West Ham United,Defender,Centre-Back,1997-05-23,21,1558,0,0,0,0.0,16000000,16.0,2026-03-09,0.096,-0.096,
+Hannibal,Burnley FC,Midfield,Attacking Midfield,2003-01-21,27,1231,1,4,5,0.366,16000000,16.0,2026-03-09,0.219,0.147,
+Jean-Ricner Bellegarde,Wolverhampton Wanderers,Midfield,Central Midfield,1998-06-27,26,1250,1,1,2,0.144,16000000,16.0,2025-12-09,0.219,-0.075,
+Emmanuel Agbadou,Wolverhampton Wanderers,Defender,Centre-Back,1997-06-17,14,1101,0,0,0,0.0,16000000,16.0,2026-05-21,0.096,-0.096,
+Sean Longstaff,Leeds United,Midfield,Central Midfield,1997-10-30,23,1006,2,2,4,0.358,16000000,16.0,2026-03-09,0.219,0.139,
+Joe Willock,Newcastle United,Midfield,Central Midfield,1999-08-20,24,980,0,2,2,0.184,16000000,16.0,2025-12-09,0.219,-0.035,
+Nicolás Domínguez,Nottingham Forest,Midfield,Central Midfield,1998-06-28,27,1177,1,1,2,0.153,16000000,16.0,2025-12-09,0.219,-0.066,
+James Hill,AFC Bournemouth,Defender,Centre-Back,2002-01-10,29,2104,0,3,3,0.128,15000000,15.0,2026-03-09,0.095,0.033,
+John McGinn,Aston Villa,Midfield,Central Midfield,1994-10-18,30,2158,5,5,10,0.417,15000000,15.0,2025-12-09,0.215,0.202,
+Jacob Murphy,Newcastle United,Attack,Right Winger,1995-02-24,33,1620,3,2,5,0.278,15000000,15.0,2025-12-09,0.354,-0.076,
+Omar Alderete,Sunderland AFC,Defender,Centre-Back,1996-12-26,33,2802,1,1,2,0.064,15000000,15.0,2026-03-09,0.095,-0.031,
+Loum Tchaouna,Burnley FC,Attack,Right Winger,2003-09-08,29,1270,2,1,3,0.213,15000000,15.0,2025-12-09,0.354,-0.141,
+Jhon Arias,Wolverhampton Wanderers,Attack,Right Winger,1997-09-21,23,1124,1,0,1,0.08,15000000,15.0,2026-05-26,0.354,-0.274,under-performer
+Rodrigo Gomes,Wolverhampton Wanderers,Midfield,Left Midfield,2003-07-07,22,958,3,0,3,0.282,15000000,15.0,2025-12-09,0.215,0.067,
+Rico Henry,Brentford FC,Defender,Left-Back,1997-07-08,25,1329,0,0,0,0.0,15000000,15.0,2025-12-09,0.095,-0.095,
+Joe Rodon,Leeds United,Defender,Centre-Back,1997-10-22,35,2954,2,0,2,0.061,15000000,15.0,2026-03-09,0.095,-0.034,
+Tim Iroegbunam,Everton FC,Midfield,Central Midfield,2003-06-30,29,1486,0,3,3,0.182,15000000,15.0,2026-03-09,0.215,-0.033,
+Lamare Bogarde,Aston Villa,Midfield,Defensive Midfield,2004-01-05,28,1048,0,0,0,0.0,15000000,15.0,2026-03-09,0.215,-0.215,
+Konstantinos Mavropanos,West Ham United,Defender,Centre-Back,1997-12-11,31,2532,3,0,3,0.107,15000000,15.0,2025-12-09,0.095,0.012,
+Bashir Humphreys,Burnley FC,Defender,Centre-Back,2003-03-15,20,1578,0,2,2,0.114,15000000,15.0,2026-03-09,0.095,0.019,
+Samuel Chukwueze,Fulham FC,Attack,Right Winger,1999-05-22,23,1074,3,4,7,0.587,15000000,15.0,2026-03-09,0.354,0.233,
+Axel Disasi,West Ham United,Defender,Centre-Back,1998-03-11,14,1255,0,0,0,0.0,15000000,15.0,2025-12-09,0.095,-0.095,
+David Brooks,AFC Bournemouth,Attack,Right Winger,1997-07-08,31,1199,1,3,4,0.3,14000000,14.0,2026-03-09,0.348,-0.048,
+Morato,Nottingham Forest,Defender,Centre-Back,2001-06-30,21,1341,1,0,1,0.067,14000000,14.0,2025-12-09,0.093,-0.026,
+Kyle Walker-Peters,West Ham United,Defender,Right-Back,1997-04-13,23,1380,1,0,1,0.065,13000000,13.0,2025-12-09,0.092,-0.027,
+Saša Lukić,Fulham FC,Midfield,Central Midfield,1996-08-13,26,1734,1,3,4,0.208,12000000,12.0,2025-12-09,0.203,0.005,
+Tomáš Souček,West Ham United,Midfield,Defensive Midfield,1995-02-27,35,2199,5,0,5,0.205,12000000,12.0,2025-12-09,0.203,0.002,
+Zian Flemming,Burnley FC,Attack,Centre-Forward,1998-08-01,29,1776,11,0,11,0.557,12000000,12.0,2026-03-09,0.337,0.22,
+Hugo Bueno,Wolverhampton Wanderers,Defender,Left-Back,2002-09-18,35,2366,1,2,3,0.114,12000000,12.0,2026-03-09,0.091,0.023,
+Mathias Jensen,Brentford FC,Midfield,Central Midfield,1996-01-01,36,2252,3,1,4,0.16,12000000,12.0,2025-12-09,0.203,-0.043,
+Ilia Gruev,Leeds United,Midfield,Defensive Midfield,2000-05-06,23,1324,0,3,3,0.204,12000000,12.0,2026-03-09,0.203,0.001,
+Jayden Bogle,Leeds United,Defender,Right-Back,2000-07-27,34,2805,1,4,5,0.16,12000000,12.0,2026-03-09,0.091,0.069,
+Jackson Tchatchoua,Wolverhampton Wanderers,Defender,Right-Back,2001-09-14,31,1837,0,1,1,0.049,12000000,12.0,2025-12-09,0.091,-0.042,
+James Justin,Leeds United,Defender,Right-Back,1998-02-23,29,1896,2,1,3,0.142,12000000,12.0,2025-12-09,0.091,0.051,
+Daichi Kamada,Crystal Palace,Midfield,Attacking Midfield,1996-08-05,28,1909,0,1,1,0.047,12000000,12.0,2025-12-09,0.203,-0.156,
+Yerson Mosquera,Wolverhampton Wanderers,Defender,Centre-Back,2001-05-02,27,2143,0,0,0,0.0,12000000,12.0,2026-03-09,0.091,-0.091,
+Kenny Tete,Fulham FC,Defender,Right-Back,1995-10-09,22,1795,1,0,1,0.05,11000000,11.0,2025-12-09,0.089,-0.039,
+Andrew Robertson,Liverpool FC,Defender,Left-Back,1994-03-11,24,1172,1,0,1,0.077,10000000,10.0,2026-03-09,0.087,-0.01,
+Timothy Castagne,Fulham FC,Defender,Right-Back,1995-12-05,30,1842,0,0,0,0.0,10000000,10.0,2025-12-09,0.087,-0.087,
+Granit Xhaka,Sunderland AFC,Midfield,Defensive Midfield,1992-09-27,34,2901,1,6,7,0.217,10000000,10.0,2025-12-09,0.193,0.024,
+Lyle Foster,Burnley FC,Attack,Centre-Forward,2000-09-03,26,1372,3,2,5,0.328,10000000,10.0,2025-12-09,0.323,0.005,
+David Møller Wolfe,Wolverhampton Wanderers,Defender,Left-Back,2002-04-23,22,1048,0,2,2,0.172,10000000,10.0,2025-12-09,0.087,0.085,
+Harry Maguire,Manchester United,Defender,Centre-Back,1993-03-05,23,1655,1,2,3,0.163,10000000,10.0,2025-12-09,0.087,0.076,
+Luke Shaw,Manchester United,Defender,Left-Back,1995-07-12,38,3233,1,1,2,0.056,10000000,10.0,2025-12-09,0.087,-0.031,
+Lukas Nmecha,Leeds United,Attack,Centre-Forward,1998-12-14,31,1073,6,1,7,0.587,10000000,10.0,2026-03-09,0.323,0.264,
+Ao Tanaka,Leeds United,Midfield,Central Midfield,1998-09-10,28,1318,2,0,2,0.137,10000000,10.0,2025-12-09,0.193,-0.056,
+Freddie Potts,West Ham United,Midfield,Defensive Midfield,2003-09-12,22,1167,0,1,1,0.077,10000000,10.0,2026-03-09,0.193,-0.116,
+Santiago Bueno,Wolverhampton Wanderers,Defender,Centre-Back,1998-11-09,29,2553,3,2,5,0.176,10000000,10.0,2025-12-09,0.087,0.089,
+Ryan Christie,AFC Bournemouth,Midfield,Central Midfield,1995-02-22,26,986,2,0,2,0.183,9000000,9.0,2025-12-09,0.187,-0.004,
+Lucas Digne,Aston Villa,Defender,Left-Back,1993-07-20,31,1852,0,6,6,0.292,8000000,8.0,2025-12-09,0.083,0.209,
+Jorge Cuenca,Fulham FC,Defender,Centre-Back,1999-11-17,15,938,0,0,0,0.0,8000000,8.0,2026-03-09,0.083,-0.083,
+Marcus Edwards,Burnley FC,Attack,Right Winger,1998-12-03,23,1065,1,3,4,0.338,8000000,8.0,2025-12-09,0.306,0.032,
+Hee-chan Hwang,Wolverhampton Wanderers,Attack,Centre-Forward,1996-01-26,26,1455,2,2,4,0.247,8000000,8.0,2026-03-09,0.306,-0.059,
+Jefferson Lerma,Crystal Palace,Midfield,Defensive Midfield,1994-10-25,31,1724,0,4,4,0.209,8000000,8.0,2025-12-09,0.18,0.029,
+Casemiro,Manchester United,Midfield,Defensive Midfield,1992-02-23,34,2589,9,2,11,0.382,8000000,8.0,2025-12-09,0.18,0.202,
+Adam Armstrong,Wolverhampton Wanderers,Attack,Centre-Forward,1997-02-10,14,1147,2,2,4,0.314,8000000,8.0,2026-03-09,0.306,0.008,
+James Tarkowski,Everton FC,Defender,Centre-Back,1992-11-19,37,3330,2,3,5,0.135,7000000,7.0,2025-12-09,0.081,0.054,
+Fabian Schär,Newcastle United,Defender,Centre-Back,1991-12-20,16,1091,0,0,0,0.0,6000000,6.0,2025-12-09,0.078,-0.078,
+James Ward-Prowse,Burnley FC,Midfield,Central Midfield,1994-11-01,18,1097,0,1,1,0.082,6000000,6.0,2025-12-09,0.164,-0.082,
+Josh Cullen,Burnley FC,Midfield,Central Midfield,1996-04-07,18,1520,2,2,4,0.237,6000000,6.0,2026-03-09,0.164,0.073,
+Hjalmar Ekdal,Burnley FC,Defender,Centre-Back,1998-10-21,19,1540,0,0,0,0.0,6000000,6.0,2025-12-09,0.078,-0.078,
+Chris Wood,Nottingham Forest,Attack,Centre-Forward,1991-12-07,15,907,3,0,3,0.298,6000000,6.0,2026-03-09,0.284,0.014,
+Will Hughes,Crystal Palace,Midfield,Central Midfield,1995-04-17,31,1568,0,0,0,0.0,6000000,6.0,2025-12-09,0.164,-0.164,
+Victor Lindelöf,Aston Villa,Defender,Centre-Back,1994-07-17,17,944,0,1,1,0.095,6000000,6.0,2025-12-09,0.078,0.017,
+Dan Burn,Newcastle United,Defender,Centre-Back,1992-05-09,29,2199,1,3,4,0.164,5000000,5.0,2025-12-09,0.075,0.089,
+Callum Wilson,West Ham United,Attack,Centre-Forward,1992-02-27,32,1242,7,1,8,0.58,5000000,5.0,2025-12-09,0.271,0.309,over-performer
+Reinildo Mandava,Sunderland AFC,Defender,Left-Back,1994-01-21,25,1969,0,2,2,0.091,5000000,5.0,2025-12-09,0.075,0.016,
+Jacob Bruun Larsen,Burnley FC,Attack,Left Winger,1998-09-19,28,1023,0,1,1,0.088,5000000,5.0,2025-12-09,0.271,-0.183,
+Axel Tuanzebe,Burnley FC,Defender,Centre-Back,1997-11-14,14,1202,1,0,1,0.075,5000000,5.0,2025-12-09,0.075,0.0,
+Lucas Pires,Burnley FC,Defender,Left-Back,2001-03-24,20,1406,0,0,0,0.0,5000000,5.0,2025-12-09,0.075,-0.075,
+Tyrone Mings,Aston Villa,Defender,Centre-Back,1993-03-13,17,1323,0,1,1,0.068,4000000,4.0,2025-12-09,0.071,-0.003,
+Lewis Dunk,Brighton & Hove Albion,Defender,Centre-Back,1991-11-21,33,2837,1,0,1,0.032,4000000,4.0,2025-12-09,0.071,-0.039,
+Raúl Jiménez,Fulham FC,Attack,Centre-Forward,1991-05-05,36,2199,9,3,12,0.491,4000000,4.0,2025-12-09,0.254,0.237,
+Danny Welbeck,Brighton & Hove Albion,Attack,Centre-Forward,1990-11-26,37,2266,13,1,14,0.556,4000000,4.0,2025-12-09,0.254,0.302,over-performer
+Michael Keane,Everton FC,Defender,Centre-Back,1993-01-11,33,2590,3,1,4,0.139,4000000,4.0,2025-12-09,0.071,0.068,
+Pascal Groß,Brighton & Hove Albion,Midfield,Central Midfield,1991-06-15,19,1637,1,3,4,0.22,3500000,3.5,2025-12-19,0.133,0.087,
+Kieran Trippier,Newcastle United,Defender,Right-Back,1990-09-19,21,1592,0,1,1,0.057,2500000,2.5,2025-12-09,0.062,-0.005,
+Kyle Walker,Burnley FC,Defender,Right-Back,1990-05-28,36,3097,0,2,2,0.058,2500000,2.5,2025-12-09,0.062,-0.004,
+Joël Veltman,Brighton & Hove Albion,Defender,Right-Back,1992-01-15,24,1050,1,0,1,0.086,2500000,2.5,2025-12-09,0.062,0.024,
+Josh Laurent,Burnley FC,Midfield,Central Midfield,1995-05-06,33,1759,1,0,1,0.051,2000000,2.0,2025-12-09,0.102,-0.051,
+Jordan Henderson,Brentford FC,Midfield,Defensive Midfield,1990-06-17,32,1921,1,3,4,0.187,2000000,2.0,2025-12-09,0.102,0.085,
+Idrissa Gueye,Everton FC,Midfield,Defensive Midfield,1989-09-26,25,2102,2,3,5,0.214,1000000,1.0,2025-12-09,0.063,0.151,
+Adam Smith,AFC Bournemouth,Defender,Right-Back,1991-04-29,22,1080,0,2,2,0.167,500000,0.5,2025-12-09,0.033,0.134,
