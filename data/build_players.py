@@ -6,15 +6,21 @@ because they are too large): appearances.csv, games.csv, players.csv,
 player_valuations.csv, clubs.csv
 
 Rules (decided by the author):
-  - Season 2025-26 of the Premier League only (competition GB1, season 2025).
-  - Goals, assists and minutes are added up over that season's Premier League
-    games only (no cup or European games).
-  - Only outfield players (goalkeepers removed) with at least 900 minutes.
+  - Premier League season 25-26 only (competition GB1, season 2025).
+  - Goals, assists and minutes are added up over the Premier League season
+    games only, excluding European competitions or cup games
+  - Only outfield players with at least 900 minutes.
   - gaPer90 = (goals + assists) / minutes * 90
-  - Market value = the player's latest Transfermarkt valuation on or before
-    31 May 2026, the end of the season.
-  - A player who played for two Premier League clubs is listed with the club
-    he played the most minutes for.
+  - The Market value is the player's latest Transfermarkt valuation on/before
+    31 May 2026, which is the end of the season
+  - A player who played for two PL clubs is listed with the club he played most for
+  - Expected output: for each position the trend line is placed (least squares) 
+    of gaPer90 against the natural log of market value. expectedGaPer90 is the prediciton 
+    for the player's value, and then the is residual = gaPer90 - expectedGaPer90 
+    (positive = delivered more than predicted). The log is used because a 
+    few very expensive players would otherwise dominate the line.
+  - The 6 largest positive residuals are labelled "over-performer" and the 6
+    largest negative residuals "under-performer" in the anomaly column.
 
 Usage: python3 build_players.py <folder with the Kaggle csv files> players2025.csv
 """
@@ -86,6 +92,27 @@ for pid, t in totals.items():
         "marketValueMillions": round(value / 1e6, 1),
         "valueDate": value_date,
     })
+
+# Trend line per position: gaPer90 = a + b * ln(value in millions)
+import math
+for pos in {r["position"] for r in rows}:
+    group = [r for r in rows if r["position"] == pos]
+    xs = [math.log(r["marketValueMillions"]) for r in group]
+    ys = [r["gaPer90"] for r in group]
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+    a = my - b * mx
+    for r, x in zip(group, xs):
+        r["expectedGaPer90"] = round(a + b * x, 3)
+        r["residual"] = round(r["gaPer90"] - (a + b * x), 3)
+
+for r in rows:
+    r["anomaly"] = ""
+by_residual = sorted(rows, key=lambda r: r["residual"])
+for r in by_residual[:6]:
+    r["anomaly"] = "under-performer"
+for r in by_residual[-6:]:
+    r["anomaly"] = "over-performer"
 
 rows.sort(key=lambda r: -r["marketValueEur"])
 with open(out_file, "w", newline="", encoding="utf-8") as f:
