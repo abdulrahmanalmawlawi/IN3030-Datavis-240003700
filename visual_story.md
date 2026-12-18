@@ -551,6 +551,12 @@ Do numbers get football right? Mostly, yes, they do. They are a useful starting 
 
 {(references|}
 
+- Cariboo, D. (n.d.) _Football Data from Transfermarkt_ [dataset]. Kaggle. Available at: https://www.kaggle.com/datasets/davidcariboo/player-scores (Accessed: 12 December 2026).
+- Fjelstul, J.C. (2021) _The Fjelstul World Cup Database_ [dataset]. GitHub. Available at: https://github.com/jfjelstul/worldcup (Accessed: 12 December 2026).
+- Football-Data.co.uk (n.d.) _England Football Results Betting Odds_ [dataset]. Available at: https://www.football-data.co.uk/englandm.php (Accessed: 12 December 2026).
+- Imafuko, L.Y. (n.d.) _FIFA Men's World Ranking_ [dataset]. Kaggle. Available at: https://www.kaggle.com/datasets/lucasyukioimafuko/fifa-mens-world-ranking (Accessed: 12 December 2026).
+- Rivière, P. (n.d.) _visionscarto-world-atlas_ [map data, based on Natural Earth]. GitHub. Available at: https://github.com/visionscarto/world-atlas (Accessed: 16 December 2026).
+
 {|references)}
 
 <!-- EMBEDDED DATA START -->
