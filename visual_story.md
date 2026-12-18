@@ -30,7 +30,11 @@ decadeColours =
 
 {(whoami|} {|whoami)}
 
-Introduction to motivate the reader here.
+Numbers tell us what should happen; football isn't an exception; bookmakers set odds on who will win, analysts and club staff place market values on their players, and FIFA hosts a comprehensive ranking for every nation in the world. These aren't just numbers; they shape how nations, fans and pundits think about the game, but football is a tale as old as time, full of surprises. Underdogs win, unexpected players score, and small nations knock out world champions.
+
+This visual story delves into whether numbers can get football right; it looks at 3 different kinds of expectations and then compares them with the reality. First, it compares Premier League matches between two periods (2000-09 and 2010-2019) and sees how often the bookmakers' favourite won and if odds became more accurate over time. Second, it compares the value of Premier League players with their G+A per 90 to see whether there is a correlation between price and goal contributions. Lastly, it looks at 32-team World Cups from 1998 to 2022 to see how often lower-ranked teams won and where the upsets came from.
+
+All the graphs are interactive to allow for reader exploration and getting more data where wanted.
 
 **Overarching question:** How reliably does football's main measures of expectation (betting odds, market values and rankings) represent what actually happens?
 
@@ -180,7 +184,28 @@ predictability =
     toVegaLite [ vConcat [ chartA, chartC ] ]
 ```
 
-_key takeaways or insights from visualisation 1 here._
+### What the charts show
+
+**Chart A**
+
+The chart allows us to see that the 2010s were on average slightly more predictable. The favourites won 54.4% of matches in the 2010s, whereas they only won 52.9% in the 2000s, with the difference only being 1.5 percentage points. The biggest difference between two seasons would be 47.6% and 60.8%. This shows how minuscule the difference is between the two decades. This big swing came in the 2010s where 47.6% and 60.8%, the least and most predictable seasons were within that period. There was also a slight downturn in draws, going from 25.8% to 24.6%, and underdog wins dropped from 21.4% to 20.9%, and they both fell slightly.
+
+**Possible reasons:**
+
+- 2015-2016 will go down as a historic season where Leicester City won the Premier League with odds at 5000-1 at the beginning of the season; traditionally big clubs underperformed while an underdog kept winning; this allowed the favourites to lose more often.
+- 2016-2017 was the most predictable; Chelsea coasted, winning 30 games, Tottenham finished on 86 points, and the big-size clubs pulled away from the rest, pushing the gap even further, which made weaker teams lose more often and stronger ones win more.
+
+**Chart C**
+
+Both of the lines sat mostly above the diagonal, favourites usually more often than the odds would have suggested, meaning they were slightly underrated favourites. The 2000s were even further off, the odds gave the favorites a 54% chance of winning, they ended up winning 61% of the time in comparison to the 56% in the 2010s, the 2010s line sat closer to the offs exactly right so in turn the odds became more accurate over time.
+
+**Why might the odds have become more accurate?**
+
+The introduction of more analytics and detailed match data such as xG and xA in addition to OPTA allowed bookmakers better information to base their odds on. Due to the growth in the betting market, exchanges and bookmakers that provided bad odds had to rectify them to keep their competitive edge. There is also a small caveat in my data: the number of bookmakers that I averaged per match is dependent on the season, averaging around 5-10, so the market expectations are dependent on the group of bookmakers as well.
+
+**What does the big picture show?**
+
+The Premier League grew more predictable, and the odds matched it, becoming better at predicting it while seasons like 2015-2016 show how expectations can still be wrong, this rather than showing a cause shows an association with the decade, other factors such as money, tactics, and squads all changed at the same time as well.
 
 ## How closely did the market value of an outfield Premier League player with at least 900 minutes reflect their goals + assists per 90 minutes in the 2025-2026 season? Which players served as anomalies by delivering either far more or less than their value would suggest?
 
@@ -319,7 +344,27 @@ valueVsOutput =
         ]
 ```
 
-_key takeaways or insights from visualisation 2 here._
+### What the chart shows
+
+**The chart**
+
+The scatterplot highlights the link between the market value and the output of a player, a rather weak one. More expensive players tend to produce more goals and assists per 90; this is why all three trend lines slope upwards, but with that consideration, the dots are spread widely around the lines; the price only accounts for and explains a small part of the players' output. Position played a rather large role: attackers averaged 0.40 G+A per 90, midfielders 0.25 and defenders 0.10, with the defenders' trend line basically being flat; 27 out of 30 players that had no goal contributions were also defenders; this further shows us that G+A is not the best measure for players, especially defenders.
+
+**Overperformers**
+
+The standout overperformer was Bruno Fernandes; he produced 0.88 G+A per 90 where his price tag would expect somewhere along 0.27. The most expensive player in the league, Erling Haaland, is valued at €200 million but still beat his trend line too with 1.07 G+A per 90, the highest in the league. Some other standouts were Cherki with 12 assists, Danny Welbeck (€4 million, 13 goals) and Callum Wilson (€5 million) delivering double what their value would suggest.
+
+**Underperformers**
+
+Anthony Elanga, valued at €40 million, showed up for only 1 assist in 1300 minutes; Oscar Bobb, Dwight McNeil, Jhon Arias and Randal Kolo Muani were all attackers that only returned a quarter of the output expected at their price; Carlos Baleba, valued at €55 million, had no G+A at all.
+
+**Possible reasons**
+
+The reasons behind these stats are various, market value is not calculated purely off current output, the age of a player plays a massive role too, Welbeck and Wilson, both nearing the end of their careers will retain relatively low market value whereas younger players' value will take their age and potential into account boosting it, the positions also matter, Baleba is a defensive midfielder, his job is much different to a midfielder such as Bruno Fernandes. Furthermore, players who take set pieces such as free kicks and penalties, such as Bruno Fernandes, will regularly have more opportunities to score, boosting their numbers.
+
+**What does the big picture show us?**
+
+Market value is a very, very rough guide when it comes to estimating attacking output; it rather reflects a multitude of other factors such as age, potential, position, reputation in addition to G+A. Players who prove to be such anomalies are those whose price is driven by something that G+A doesn't take into account; this chart allows us to find the surprises that we don't expect.
 
 ## How often did the FIFA rankings correctly predict the winners across the 32-team World Cups from 1998 to 2022? Which games were the biggest upsets based on the ranking gap, and have upsets become more or less common?
 
@@ -474,9 +519,35 @@ worldCupUpsets =
     toVegaLite [ q3Matches [], vConcat [ chartRate, chartUpsets, chartMap ] ]
 ```
 
-_key takeaways or insights from visualisation 3 here._
+### What the charts show
 
-_Final wrap up here._
+**The charts**
+
+Across the seven 32-team World Cups, the rankings served as a reliable guide, leaving out the draws that occurred (83), the higher-ranked team won 286/365 matches that had a winner, a 78% conversion rate. That also means that 22%, or roughly 1 in 5 matches, was an upset; the rate of upsets stayed steady between 1998 and 2010 around 19-24% before dropping to 14.5% in 2014. Beyond that, it saw its largest increase, rising to 25.5% in 2018 and 27.8% in 2022, the two highest of the period; while this shows that upsets have not risen steadily, the two most recent 32-team World Cups were the most unpredictable.
+
+**The biggest upsets**
+
+Measuring upsets by ranking gap, Nigeria (64) beating Spain (13) with a gap of 51 in the year 1998 being the largest, followed by South Korea (51) beating Germany (1) in 2018 and Saudi Arabia (53) beating Argentina (3) in 2022, with both gaps coming in at 50 positions, rounding out the top 3. Historically, 5 of the biggest 6 upsets have occurred in the group stage, although upsets were just as common in both stages when averaged out; the big shocks tend to happen in the group stages while smaller upsets carry onto the rest of the knockouts.
+
+**Which countries caused them**
+
+South Korea had the most upsets of all at 7; Croatia and Ghana followed at 5 each. The map further shows that upsets came from all over the world, not just one region, with African and Asian teams causing almost half of them (36 of 79), as they make up a larger majority of the lower FIFA rankings.
+
+**Possible reasons**
+
+There are many reasons that could explain why the two last tournaments had far more upsets, the gap between nations has narrowed, the biggest upsets involved favorites who seemed to struggle badly on their day, such as defending champions leaving in the group stage in 2018. The 2022 World Cup was also played during November and December in the middle of the European season introducing a new schedule and added fatigue onto the players. As time went on FIFA has also adjusted how they calculate their rankings, which to begin with are a rough measure, they're based off long term statistics and don't account for teams form going into tournaments.
+
+**What does the big picture show?**
+
+FIFA rankings allowed us to predict the winner 4/5 times, they are useful but imperfect as most statistics are when it comes to predicting the winner of a game, upsets have not risen every tournament but the two most recent ones seemed to be exceptionally high, suggesting rankings have recently become less reliable, this shows an association and further conclusions would require football knowledge to explain the individual shocks behind these numbers.
+
+## Conclusion
+
+Across the visual story, the numbers seemed really accurate at getting football right but never completely. The bookmakers' favourite won just over half in both periods of time; the odds became slightly more accurate. FIFA's rankings did even better; the higher-ranked teams won almost 4 in every 5 times that had a winner, and market value was the weakest indicator of all; more expensive players did tend to produce more goals and assists, but the link was barely noticeable while position mattered far more than price did.
+
+The charts tell a story that shows that expectations work well on average but fail in certain cases such as 2015-2016, Danny Welbeck and Elanga and South Korea and Germany. Numbers do not capture the reality of football; the beauty of football is in its unpredictability, and all football fans would say the same.
+
+Do numbers get football right? Mostly, yes, they do. They are a useful starting point for knowing what to expect, but football is more than numbers; it's a form of art within itself and that's something the numbers can't pick up on.
 
 {(references|}
 
