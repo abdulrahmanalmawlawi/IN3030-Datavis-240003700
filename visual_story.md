@@ -28,7 +28,15 @@ decadeColours =
 
 # Expectations vs Reality, do the numbers get football right?
 
-{(whoami|} {|whoami)}
+{(whoami|}
+
+Name: Abdulrahman Al-Mawlawi
+
+City email: abdulrahman.al-mawlawi@city.ac.uk
+
+Student number: 240003700
+
+{|whoami)}
 
 Numbers tell us what should happen; football isn't an exception; bookmakers set odds on who will win, analysts and club staff place market values on their players, and FIFA hosts a comprehensive ranking for every nation in the world. These aren't just numbers; they shape how nations, fans and pundits think about the game, but football is a tale as old as time, full of surprises. Underdogs win, unexpected players score, and small nations knock out world champions.
 
